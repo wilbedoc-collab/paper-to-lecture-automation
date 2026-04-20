@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "domain_pack_present": true,
+  "valid": true,
+  "error_count": 0,
+  "weak_pack": true,
+  "fallback_mode_ready": true,
+  "context_flush": {
+    "status": "PASS",
+    "action": "flush_agent_context_memory",
+    "performed": true
+  },
+  "blacklist_hit_count": 1
+}

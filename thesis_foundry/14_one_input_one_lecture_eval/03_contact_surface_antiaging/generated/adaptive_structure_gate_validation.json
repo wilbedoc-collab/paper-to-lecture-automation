@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-04-19T15:23:30.513873+00:00",
+  "status": "PASS",
+  "adaptive_structure_used": false,
+  "required_equivalents_present": [
+    "body",
+    "conclusion",
+    "counter",
+    "opening",
+    "thesis"
+  ],
+  "missing_equivalents": [],
+  "orchestrator_review_required": false
+}

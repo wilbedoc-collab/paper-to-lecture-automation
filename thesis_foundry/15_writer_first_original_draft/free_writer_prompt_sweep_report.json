@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-04-19T16:55:19.382969+00:00",
+  "thesis_text": "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다",
+  "items": [
+    {
+      "variant_id": "A",
+      "name": "declarative_pressure",
+      "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_A_declarative_pressure.md",
+      "word_count": 199,
+      "naturalness": 8,
+      "deepening_power": 7,
+      "clinical_translation": 6,
+      "counter_resilience": 5,
+      "total_score": 30
+    },
+    {
+      "variant_id": "B",
+      "name": "mechanism_deepening",
+      "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_B_mechanism_deepening.md",
+      "word_count": 187,
+      "naturalness": 7,
+      "deepening_power": 9,
+      "clinical_translation": 5,
+      "counter_resilience": 5,
+      "total_score": 30
+    },
+    {
+      "variant_id": "C",
+      "name": "clinical_persuasion",
+      "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_C_clinical_persuasion.md",
+      "word_count": 158,
+      "naturalness": 8,
+      "deepening_power": 7,
+      "clinical_translation": 9,
+      "counter_resilience": 6,
+      "total_score": 33
+    },
+    {
+      "variant_id": "D",
+      "name": "counter_recovery",
+      "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_D_counter_recovery.md",
+      "word_count": 167,
+      "naturalness": 7,
+      "deepening_power": 7,
+      "clinical_translation": 6,
+      "counter_resilience": 9,
+      "total_score": 33
+    },
+    {
+      "variant_id": "E",
+      "name": "free_longform",
+      "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_E_free_longform.md",
+      "word_count": 195,
+      "naturalness": 9,
+      "deepening_power": 8,
+      "clinical_translation": 7,
+      "counter_resilience": 6,
+      "total_score": 34
+    }
+  ],
+  "best": {
+    "variant_id": "E",
+    "name": "free_longform",
+    "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_E_free_longform.md",
+    "word_count": 195,
+    "naturalness": 9,
+    "deepening_power": 8,
+    "clinical_translation": 7,
+    "counter_resilience": 6,
+    "total_score": 34
+  }
+}

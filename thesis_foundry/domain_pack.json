@@ -1,0 +1,20 @@
+{
+  "domain_name": "ecm_generic_pack",
+  "domain_lexicon": ["ECM", "matrix", "adhesion", "microenvironment"],
+  "seed_patterns": {
+    "structural_order": ["구조", "배열"],
+    "cell_environment_relation": ["환경", "관계"]
+  },
+  "axis_candidates": ["structural_cue", "tissue_response", "frame_only"],
+  "blocked_axis_patterns": ["clinical_superiority", "direct_efficacy"],
+  "mediator_examples": ["ligand arrangement", "matrix interface"],
+  "fewshot_exemplars": [
+    {"track": "macro_synthesis_track", "text": "이 구조는 단순 배경이 아니라 조직 수준 맥락을 제공한다."},
+    {"track": "micro_mechanistic_track", "text": "이 배열은 세포 부착과 힘 전달의 단서로 해석될 수 있다."}
+  ],
+  "style_bias": {"tone": "lecture_like", "avoid": ["generic placeholder"]},
+  "synonym_set": {
+    "구조적 질서의 흔적": ["질서의 흔적", "구조적 질서"],
+    "공간적 배열과 결합 관계": ["배열과 결합 관계", "공간적 배열"]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "branch": "investor",
+  "anchors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "remap": {
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "6": 4,
+    "7": 5,
+    "8": 6,
+    "9": 7,
+    "12": 8
+  },
+  "entries": [
+    {
+      "anchor": 1,
+      "citation": "Reference 1"
+    },
+    {
+      "anchor": 2,
+      "citation": "Reference 2"
+    },
+    {
+      "anchor": 3,
+      "citation": "Reference 3"
+    },
+    {
+      "anchor": 4,
+      "citation": "Reference 4"
+    },
+    {
+      "anchor": 5,
+      "citation": "Reference 5"
+    },
+    {
+      "anchor": 6,
+      "citation": "Reference 6"
+    },
+    {
+      "anchor": 7,
+      "citation": "Reference 7"
+    },
+    {
+      "anchor": 8,
+      "citation": "Reference 8"
+    }
+  ]
+}

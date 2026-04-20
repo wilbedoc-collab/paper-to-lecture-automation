@@ -1,0 +1,24 @@
+modes:
+  thesis_mode:
+    required_outputs:
+      - weighted_evidence_table
+      - advocacy_lecture_script
+      - sentence_cited_lecture
+      - boundary_guard_report
+  exploration_mode:
+    required_outputs:
+      - topic_map.yaml
+      - source_policy.yaml
+      - queries_pubmed.json
+      - theme_clusters.json
+      - signal_vs_noise_report.md
+      - trend_mapping_report.md
+      - candidate_theses.md
+      - candidate_thesis_handoff.json
+  broad_review_mode:
+    required_outputs:
+      - review_outline.md
+      - review_script_safe.md
+      - review_reference_pack.md
+rule:
+  do_not_flatten_source_credibility: true

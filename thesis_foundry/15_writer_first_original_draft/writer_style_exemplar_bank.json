@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-04-19T16:24:19.932851+00:00",
+  "source_count": 3,
+  "pattern_only": true,
+  "content_fragments_removed": true,
+  "style_analysis": {
+    "marker_counts": {
+      "mechanism_bridge": 30,
+      "clinical_translation": 7,
+      "compression": 5,
+      "contrast_turn": 4,
+      "redefinition": 1
+    },
+    "preferred_opening_phrases": [
+      "hADM이 화상에",
+      "마지막으로, 최근에는",
+      "따라서 안와주위",
+      "또한 성분의",
+      "대부분의 필러는",
+      "ECM은 조직의",
+      "이는 환자와",
+      "어릴 적부터",
+      "그렇지만 ‘노화’로",
+      "이러한 부분이"
+    ],
+    "preferred_endings": [
+      "이다.",
+      "합니다.",
+      "입니다.",
+      "됩니다."
+    ],
+    "average_sentence_word_length": 15.11,
+    "sentence_count_used": 53,
+    "style_rules": [
+      "강한 선언으로 시작할 것",
+      "반면/하지만/오히려로 대비축을 분명히 돌릴 것",
+      "단순한 ~가 아니다 식의 재정의를 적극 사용할 것",
+      "즉/결국/따라서로 논리를 압축할 것",
+      "기전 설명 뒤에는 임상 번역 문장을 붙일 것",
+      "문체 참고 원문의 내용을 복사하지 말고 패턴만 사용할 것"
+    ]
+  }
+}

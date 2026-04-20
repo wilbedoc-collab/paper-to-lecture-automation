@@ -1,0 +1,120 @@
+[
+  {
+    "claim_id": "C001",
+    "claim_text": null,
+    "claim_role": "exploratory",
+    "retrieval_target": "testable_thesis",
+    "source_family_balance": {
+      "biomedical": 3,
+      "biomaterial": 1
+    },
+    "intervention_form_factor_trace": "unspecified",
+    "evidence_direction_balance": {
+      "support": 2,
+      "counter": 1,
+      "neutral": 1
+    },
+    "directness_balance": {
+      "mechanistic": 2,
+      "translational": 1,
+      "direct_human": 0
+    },
+    "support_evidence": [
+      {
+        "source_id": "SRC001",
+        "source_family": "biomedical",
+        "direction_guess": "support_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      },
+      {
+        "source_id": "SRC002",
+        "source_family": "biomaterial",
+        "direction_guess": "support_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      }
+    ],
+    "counter_evidence": [
+      {
+        "source_id": "SRC003",
+        "source_family": "biomedical",
+        "direction_guess": "counter_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      }
+    ],
+    "neutral_evidence": [
+      {
+        "source_id": "SRC004",
+        "source_family": "biomedical",
+        "direction_guess": "ambiguous_requires_fulltext",
+        "directness_guess": "translational",
+        "intervention_form_factor": "unspecified"
+      }
+    ],
+    "proxy_evidence": [
+      {
+        "source_id": "SRC001",
+        "source_family": "biomedical",
+        "direction_guess": "support_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      },
+      {
+        "source_id": "SRC002",
+        "source_family": "biomaterial",
+        "direction_guess": "support_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      },
+      {
+        "source_id": "SRC003",
+        "source_family": "biomedical",
+        "direction_guess": "counter_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      }
+    ],
+    "active_evidence": [
+      {
+        "source_id": "SRC001",
+        "source_family": "biomedical",
+        "direction_guess": "support_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      },
+      {
+        "source_id": "SRC002",
+        "source_family": "biomaterial",
+        "direction_guess": "support_likely",
+        "directness_guess": "mechanistic",
+        "intervention_form_factor": "unspecified"
+      },
+      {
+        "source_id": "SRC004",
+        "source_family": "biomedical",
+        "direction_guess": "ambiguous_requires_fulltext",
+        "directness_guess": "translational",
+        "intervention_form_factor": "unspecified"
+      }
+    ],
+    "promoted_fulltext_sources": [
+      "SRC001",
+      "SRC002",
+      "SRC003",
+      "SRC004"
+    ],
+    "retrieval_gaps": [
+      "direct human evidence missing",
+      "counter balance still thin"
+    ],
+    "guardrail_note": "biomaterial evidence does not upgrade clinical efficacy directly",
+    "critical_warning": {
+      "fallback_proxy_only_forced": false,
+      "ambiguous_only_promotion_used": true
+    },
+    "salvage_candidates": [],
+    "downstream_ready": "WARN"
+  }
+]

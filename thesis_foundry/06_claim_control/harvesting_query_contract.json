@@ -1,0 +1,17 @@
+{
+  "contract_name": "autonomous_harvesting_query_v1",
+  "required": [
+    "topic_id",
+    "topic_class",
+    "topic_text",
+    "query_budget",
+    "cooldown_range_ms",
+    "daily_quota_key"
+  ],
+  "rules": {
+    "absolute_paths_only_at_runtime": true,
+    "jittered_cooldown_required": true,
+    "duplicate_query_relaunch_forbidden": true,
+    "paywall_retry_loop_forbidden": true
+  }
+}

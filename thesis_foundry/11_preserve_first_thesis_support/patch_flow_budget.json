@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "original_word_count": 8,
+      "max_patch_word_count": 26,
+      "max_inline_lattice_count": 2,
+      "overflow_detected": false,
+      "overflow_resolution": null
+    },
+    {
+      "sentence_id": "S004",
+      "original_word_count": 13,
+      "max_patch_word_count": 31,
+      "max_inline_lattice_count": 2,
+      "overflow_detected": true,
+      "overflow_resolution": "move_lattice_to_support_note"
+    }
+  ]
+}

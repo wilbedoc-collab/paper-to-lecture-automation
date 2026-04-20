@@ -1,0 +1,13 @@
+{
+  "states": [
+    "pending",
+    "accepted",
+    "rejected"
+  ],
+  "rejection_routes": [
+    "citation_surface",
+    "drafting",
+    "evidence_grading",
+    "conflict_integration"
+  ]
+}

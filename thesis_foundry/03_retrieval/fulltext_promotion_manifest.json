@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-04-18T14:53:15.318922+00:00",
+  "items": [
+    {
+      "source_id": "SRC001",
+      "claim_id": "C001",
+      "reason_for_promotion": "screening_pass",
+      "source_family": "biomedical",
+      "intervention_form_factor": "unspecified",
+      "direction_guess": "support_likely",
+      "directness_guess": "mechanistic",
+      "guardrail_note": "",
+      "handoff_allowed": true
+    },
+    {
+      "source_id": "SRC002",
+      "claim_id": "C001",
+      "reason_for_promotion": "screening_pass",
+      "source_family": "biomaterial",
+      "intervention_form_factor": "unspecified",
+      "direction_guess": "support_likely",
+      "directness_guess": "mechanistic",
+      "guardrail_note": "",
+      "handoff_allowed": true
+    },
+    {
+      "source_id": "SRC003",
+      "claim_id": "C001",
+      "reason_for_promotion": "screening_pass",
+      "source_family": "biomedical",
+      "intervention_form_factor": "unspecified",
+      "direction_guess": "counter_likely",
+      "directness_guess": "mechanistic",
+      "guardrail_note": "",
+      "handoff_allowed": true
+    },
+    {
+      "source_id": "SRC004",
+      "claim_id": "C001",
+      "reason_for_promotion": "ambiguity_salvage_promotion",
+      "source_family": "biomedical",
+      "intervention_form_factor": "unspecified",
+      "direction_guess": "ambiguous_requires_fulltext",
+      "directness_guess": "translational",
+      "guardrail_note": "Abstract too weak but promoted due to high directness guess (potential hidden evidence)",
+      "handoff_allowed": true
+    }
+  ]
+}

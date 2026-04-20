@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-04-18T14:53:15.515208+00:00",
+  "items": [
+    {
+      "claim_id": "C001",
+      "goose_attempted": true,
+      "goose_activated": false,
+      "activation_reason": "long_or_redundant_support_bundle",
+      "activation_threshold_hit": false,
+      "candidate_count_before_validation": 0,
+      "candidate_count_after_validation": 0,
+      "accepted_count": 0,
+      "validator_pass_count": 0,
+      "expected_source_tag_set": [],
+      "observed_tag_set": [],
+      "tag_integrity_verdict": "rejected_missing_tag",
+      "subset_check": "not_attempted",
+      "flourish_check": "not_attempted",
+      "flourish_sanitized_by_system": false,
+      "ceiling_check": "not_attempted",
+      "validator_final_verdict": "NOT_RUN",
+      "final_status": "rejected_missing_tag",
+      "fallback_used": true,
+      "fallback_reason": "validator_rejected_or_not_activated",
+      "fallback_source_bundle_id": "support_bundle",
+      "fallback_sentence_count": 0,
+      "fallback_downsample_applied": true
+    }
+  ]
+}

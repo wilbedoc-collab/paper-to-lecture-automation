@@ -1,0 +1,11 @@
+primary_rule: "All substantive claim-bearing sentences must end with PMID citation(s)."
+uncited_allowed_if:
+  - section transition sentence
+  - rhetorical bridge sentence
+  - lecture navigation phrase
+  - purely stylistic cadence sentence
+rules:
+  - avoid decorative citations
+  - avoid irrelevant citations
+  - avoid reusing the same PMID everywhere without reason
+  - flag unsupported sentences

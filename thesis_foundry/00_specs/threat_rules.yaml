@@ -1,0 +1,14 @@
+threat_levels:
+  - negligible_threat
+  - manageable_limitation
+  - meaningful_caution
+  - serious_challenge
+threat_dimensions:
+  - directness_to_main_thesis
+  - study_quality
+  - reproducibility_pattern
+  - biological_plausibility
+  - context_dependence
+  - dominance_vs_niche
+  - relevance_to_implication
+  - weakness_of_threatening_evidence

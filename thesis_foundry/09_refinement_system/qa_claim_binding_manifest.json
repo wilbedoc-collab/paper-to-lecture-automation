@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "qa_id": "QA001",
+      "qa_type": "objection",
+      "linked_claim_ids": [
+        "C001"
+      ],
+      "linked_sentence_ids": [
+        "S003",
+        "S004"
+      ],
+      "evidence_anchor_refs": [
+        1,
+        2
+      ],
+      "answer_ceiling": "L4",
+      "unsupported_reason_if_any": null
+    }
+  ]
+}

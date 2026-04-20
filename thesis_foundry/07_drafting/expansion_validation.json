@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_sentences_preserved": true,
+  "unsupported_axis_leak": 0,
+  "context_window_missing": 0,
+  "passage_role_missing": 0,
+  "scope_mismatch_count": 2,
+  "empirical_masquerade": 0,
+  "counter_omission": 0,
+  "parent_child_anchor_hierarchy_valid": true,
+  "release_mode": "speculative_internal_release",
+  "lexical_inheritance_missing_count": 0,
+  "multi_axis_redundancy_count": 1,
+  "context_role_surface_missing_count": 0
+}

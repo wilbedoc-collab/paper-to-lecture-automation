@@ -1,0 +1,53 @@
+{
+  "lexical_inheritance_requirement": {
+    "hard_rule": "expansion paragraph first sentence must inherit parent key noun phrase",
+    "required_fields": [
+      "parent_key_noun_phrase",
+      "inherited_lexical_span",
+      "lexical_inheritance_pass"
+    ]
+  },
+  "best_single_axis_pruning": {
+    "max_axes_per_parent": 1,
+    "selection_priority": [
+      "sentence_specificity",
+      "confidence_highest",
+      "context_fit_highest",
+      "redundancy_lowest"
+    ],
+    "required_fields": [
+      "candidate_axis_count",
+      "selected_best_axis_id",
+      "pruned_axis_ids",
+      "best_axis_selection_reason"
+    ]
+  },
+  "context_role_surface_rendering": {
+    "required_render_inputs": [
+      "passage_role",
+      "evidence_scope",
+      "scope_note",
+      "parent_key_noun_phrase"
+    ],
+    "surface_rules": {
+      "review_synthesis": [
+        "최근의 review synthesis에 따르면",
+        "현재까지의 종합적 해석에서는"
+      ],
+      "mechanistic_only": [
+        "적어도 기전 수준에서는",
+        "현재의 mechanistic model에서는"
+      ],
+      "in_vitro": [
+        "세포 수준 실험에서는",
+        "in vitro 관찰에 따르면"
+      ],
+      "author_interpretation": [
+        "저자들은 이를 …로 해석하지만"
+      ],
+      "limitation": [
+        "다만 이 해석은 … 범위를 넘지 않는다"
+      ]
+    }
+  }
+}

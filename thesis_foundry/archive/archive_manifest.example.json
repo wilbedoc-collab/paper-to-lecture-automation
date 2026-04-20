@@ -1,0 +1,20 @@
+{
+  "topic_slug": "micronized_matrix_may_be_more_advantageous_than_sheet_type_ma",
+  "timestamp": "2026-04-09_011500",
+  "main_thesis": "Micronized matrix may be more advantageous than sheet-type matrix in regenerative or anti-aging contexts under at least some biologically relevant conditions",
+  "thesis_type": "comparison_thesis",
+  "archive_version": "v1",
+  "source_files": {
+    "topic_spec": "01_intake/topic_spec_normalized.json",
+    "ranked_query_payload": "01_intake/ranked_query_payload.json",
+    "ranked_query_payload_validated": "01_intake/ranked_query_payload_validated.json",
+    "queries_support": "02_queries/queries_support.json",
+    "queries_counter": "02_queries/queries_counter.json",
+    "queries_comparison_core": "02_queries/queries_comparison_core.json",
+    "queries_comparison_counter": "02_queries/queries_comparison_counter.json",
+    "queries_proxy_support": "02_queries/queries_proxy_support.json"
+  },
+  "has_harvest": true,
+  "has_evidence": false,
+  "notes": ""
+}

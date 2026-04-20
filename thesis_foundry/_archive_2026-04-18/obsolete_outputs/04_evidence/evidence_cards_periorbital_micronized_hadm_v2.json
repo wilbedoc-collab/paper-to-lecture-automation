@@ -1,0 +1,45 @@
+[
+  {
+    "evidence_id": "peri_hadm_direct_001",
+    "tag": "[Direct]",
+    "source_basis": "abstract",
+    "paper_id": "pmc_phadm_skin_restoration_2026",
+    "title": "Injectable Particulated Human Acellular Dermal Matrix Booster for Skin Restoration: An Integrated Randomized, Split-Face, Double-Blinded Clinical Trial and Preclinical Study",
+    "evidence_role": "direct_support_for_injectable_micronized_hadm_skin_rejuvenation",
+    "claim_text": "Injectable particulate hADM showed clinical and mechanistic signals for durable dermis remodeling and functional rejuvenation in facial skin.",
+    "short_finding": "Facial skin rejuvenation trial plus preclinical data support regenerative dermis remodeling by injectable particulate hADM.",
+    "source_scope": "clinical_plus_preclinical",
+    "directness": "direct_for_facial_skin_rejuvenation_but_not_periorbital_specific",
+    "confidence": "moderate_to_high",
+    "note": "Direct for facial injectable skin rejuvenation; not anatomically specific to periorbital thin tissue."
+  },
+  {
+    "evidence_id": "peri_hadm_proxy_002",
+    "tag": "[Proxy]",
+    "source_basis": "abstract",
+    "paper_id": "springer_madm_nlf_2025",
+    "title": "Safety and Efficacy of Micronized Acellular Dermal Matrix Injection for Correction of Moderate to Severe Nasolabial Folds: A Double-Blind, Multicenter, Randomized Controlled, Non-inferior Clinical Trial",
+    "evidence_role": "proxy_support_for_facial_injectable_use",
+    "claim_text": "Micronized ADM showed clinical safety and efficacy as an injectable facial filler/scaffold with less product volume and fewer supplemental injections than comparator collagen in nasolabial folds.",
+    "short_finding": "Clinical facial-use proxy supports injectable mADM feasibility and tissue-regenerative behavior.",
+    "source_scope": "clinical",
+    "directness": "proxy_for_periorbital_thin_tissue",
+    "confidence": "moderate",
+    "note": "Facial clinical proxy, but not periorbital and not a direct thin-eyelid study."
+  },
+  {
+    "evidence_id": "peri_hadm_proxy_003",
+    "tag": "[Proxy]",
+    "source_basis": "abstract_fallback",
+    "paper_id": "pmid_19171377",
+    "pmid": "19171377",
+    "title": "Expansion and delivery of human fibroblasts on micronized acellular dermal matrix for skin regeneration.",
+    "evidence_role": "mechanistic_proxy_support",
+    "claim_text": "Micronized acellular dermal matrix may support cell attachment and delivery relevant to regenerative use.",
+    "short_finding": "Micronized ADM supported fibroblast expansion/delivery in a skin regeneration context.",
+    "source_scope": "preclinical",
+    "directness": "proxy_for_periorbital_regeneration",
+    "confidence": "moderate",
+    "note": "Useful mechanistic proxy only; not direct periorbital evidence."
+  }
+]

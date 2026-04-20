@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-04-19T17:12:10.448806+00:00",
+  "status": "PASS",
+  "packet_used": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_logic_seed_title.json",
+  "audience_packet_used": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_logic_seed_audience.json",
+  "word_count": 1009,
+  "target_15min_hit": false,
+  "shortfall_reason": "stronger and more natural than prior runs, but still under full 15-minute target in single pass"
+}

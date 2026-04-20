@@ -1,0 +1,9 @@
+{
+  "safe_repairs": [],
+  "unsafe_repairs_forbidden": [
+    "claim_id guessing",
+    "source_family reassignment",
+    "path invention",
+    "promotion reason hallucination"
+  ]
+}

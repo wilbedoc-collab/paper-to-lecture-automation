@@ -1,0 +1,8 @@
+{
+  "job_type": "pla_release_job",
+  "required": [
+    "topic_id",
+    "artifacts",
+    "checkpoints"
+  ]
+}

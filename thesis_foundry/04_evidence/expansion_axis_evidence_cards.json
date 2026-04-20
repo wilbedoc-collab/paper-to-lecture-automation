@@ -1,0 +1,240 @@
+{
+  "items": [
+    {
+      "axis_id": "S002_A01",
+      "best_support_paper": {
+        "paper_id": "P0001",
+        "title": "frame_only support paper",
+        "paper_type": "conceptual_review",
+        "selected_passage": "selected support passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "review_synthesis",
+        "scope_note": "context bounded"
+      },
+      "best_bridge_paper": {
+        "paper_id": "B0001",
+        "title": "frame_only bridge paper",
+        "paper_type": "conceptual_review",
+        "selected_passage": "selected bridge passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "discussion",
+        "scope_note": "context bounded"
+      },
+      "best_counter_paper": {
+        "paper_id": "C0001",
+        "title": "frame_only counter paper",
+        "paper_type": "counter_review",
+        "selected_passage": "selected counter passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "counterevidence",
+        "scope_note": "context bounded"
+      },
+      "best_gap_paper": {
+        "paper_id": "G0001",
+        "title": "frame_only gap paper",
+        "paper_type": "gap_review",
+        "selected_passage": "selected gap passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "limitation",
+        "scope_note": "context bounded"
+      }
+    },
+    {
+      "axis_id": "S003_A01",
+      "best_support_paper": {
+        "paper_id": "P0002",
+        "title": "structural_cue support paper",
+        "paper_type": "mechanistic_review",
+        "selected_passage": "selected support passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "review_synthesis",
+        "scope_note": "context bounded"
+      },
+      "best_bridge_paper": {
+        "paper_id": "B0002",
+        "title": "structural_cue bridge paper",
+        "paper_type": "mechanistic_review",
+        "selected_passage": "selected bridge passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "discussion",
+        "scope_note": "context bounded"
+      },
+      "best_counter_paper": {
+        "paper_id": "C0002",
+        "title": "structural_cue counter paper",
+        "paper_type": "counter_review",
+        "selected_passage": "selected counter passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "counterevidence",
+        "scope_note": "context bounded"
+      },
+      "best_gap_paper": {
+        "paper_id": "G0002",
+        "title": "structural_cue gap paper",
+        "paper_type": "gap_review",
+        "selected_passage": "selected gap passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "limitation",
+        "scope_note": "context bounded"
+      }
+    },
+    {
+      "axis_id": "S004_A01",
+      "best_support_paper": {
+        "paper_id": "P0003",
+        "title": "structural_cue support paper",
+        "paper_type": "mechanistic_review",
+        "selected_passage": "selected support passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "review_synthesis",
+        "scope_note": "context bounded"
+      },
+      "best_bridge_paper": {
+        "paper_id": "B0003",
+        "title": "structural_cue bridge paper",
+        "paper_type": "mechanistic_review",
+        "selected_passage": "selected bridge passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "discussion",
+        "scope_note": "context bounded"
+      },
+      "best_counter_paper": {
+        "paper_id": "C0003",
+        "title": "structural_cue counter paper",
+        "paper_type": "counter_review",
+        "selected_passage": "selected counter passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "counterevidence",
+        "scope_note": "context bounded"
+      },
+      "best_gap_paper": {
+        "paper_id": "G0003",
+        "title": "structural_cue gap paper",
+        "paper_type": "gap_review",
+        "selected_passage": "selected gap passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "limitation",
+        "scope_note": "context bounded"
+      }
+    },
+    {
+      "axis_id": "S004_A02",
+      "best_support_paper": {
+        "paper_id": "P0004",
+        "title": "tissue_response support paper",
+        "paper_type": "mechanistic_review",
+        "selected_passage": "selected support passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "review_synthesis",
+        "scope_note": "context bounded"
+      },
+      "best_bridge_paper": {
+        "paper_id": "B0004",
+        "title": "tissue_response bridge paper",
+        "paper_type": "mechanistic_review",
+        "selected_passage": "selected bridge passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "discussion",
+        "scope_note": "context bounded"
+      },
+      "best_counter_paper": {
+        "paper_id": "C0004",
+        "title": "tissue_response counter paper",
+        "paper_type": "counter_review",
+        "selected_passage": "selected counter passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "counterevidence",
+        "scope_note": "context bounded"
+      },
+      "best_gap_paper": {
+        "paper_id": "G0004",
+        "title": "tissue_response gap paper",
+        "paper_type": "gap_review",
+        "selected_passage": "selected gap passage",
+        "context_window_before": [
+          "before sentence 1"
+        ],
+        "context_window_after": [
+          "after sentence 1"
+        ],
+        "passage_role": "limitation",
+        "scope_note": "context bounded"
+      }
+    }
+  ]
+}

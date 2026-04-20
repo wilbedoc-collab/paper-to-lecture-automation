@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "top_level_fields": [
+    "topic_id",
+    "handoff_version",
+    "generated_at",
+    "source_artifacts",
+    "claim_units",
+    "global_warnings",
+    "downstream_ready",
+    "incomplete",
+    "blocked_reasons"
+  ]
+}

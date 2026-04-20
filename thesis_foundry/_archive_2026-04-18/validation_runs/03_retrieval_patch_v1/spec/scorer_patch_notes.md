@@ -1,0 +1,5 @@
+- weak abstract는 기본 reject/borderline
+- indirect는 기본 borderline
+- mismatch promote는 guardrail 필수
+- borderline reject는 salvage tag 필수
+- handoff는 allowed case만 통과

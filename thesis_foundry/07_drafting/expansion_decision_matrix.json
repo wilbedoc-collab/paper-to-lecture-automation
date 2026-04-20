@@ -1,0 +1,131 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "original_text": "decellularized ECM은 왜 낮은 엔트로피의 물질이라는 발상을 가능하게 하는가.",
+      "preserved": true,
+      "parent_key_noun_phrase": "",
+      "candidate_axis_count": 0,
+      "selected_best_axis_id": null,
+      "pruned_axis_ids": [],
+      "best_axis_selection_reason": "no_axis",
+      "expansion_axes_used": [],
+      "best_papers": [],
+      "key_passages": [],
+      "context_roles": [],
+      "scope_limits": [],
+      "expansion_added": false,
+      "limitation_added": false,
+      "counter_added": false,
+      "pruned_axes": []
+    },
+    {
+      "sentence_id": "S002",
+      "original_text": "오늘 제가 드리고 싶은 이야기는 어떤 확정적 임상 결론이 아니라 하나의 관점, 하나의 해석 프레임입니다.",
+      "preserved": true,
+      "parent_key_noun_phrase": "",
+      "candidate_axis_count": 1,
+      "selected_best_axis_id": "S002_A01",
+      "pruned_axis_ids": [],
+      "best_axis_selection_reason": "sentence-specificity highest",
+      "expansion_axes_used": [],
+      "best_papers": [],
+      "key_passages": [],
+      "context_roles": [],
+      "scope_limits": [],
+      "expansion_added": false,
+      "limitation_added": false,
+      "counter_added": false,
+      "pruned_axes": [
+        {
+          "axis_id": "S002_A01",
+          "status": "pruned_scope_mismatch"
+        }
+      ]
+    },
+    {
+      "sentence_id": "S003",
+      "original_text": "decellularized ECM은 단순한 생체재료가 아니라 생체가 오랜 시간에 걸쳐 형성한 구조적 질서의 흔적을 상당 부분 유지하고 있는 물질로 이해해볼 수 있습니다.",
+      "preserved": true,
+      "parent_key_noun_phrase": "구조적 질서의 흔적",
+      "candidate_axis_count": 1,
+      "selected_best_axis_id": "S003_A01",
+      "pruned_axis_ids": [],
+      "best_axis_selection_reason": "sentence-specificity highest",
+      "expansion_axes_used": [
+        "S003_A01"
+      ],
+      "best_papers": [
+        "S003_A01"
+      ],
+      "key_passages": [
+        "selected support passage"
+      ],
+      "context_roles": [
+        "review_synthesis"
+      ],
+      "scope_limits": [
+        "mechanistic_only"
+      ],
+      "expansion_added": true,
+      "limitation_added": false,
+      "counter_added": false,
+      "pruned_axes": []
+    },
+    {
+      "sentence_id": "S004",
+      "original_text": "즉 우리가 보고 있는 것은 성분의 혼합물이 아니라 세포가 살았던 자리에서 축적된 공간적 배열과 결합 관계, 그리고 미세환경의 구조입니다.",
+      "preserved": true,
+      "parent_key_noun_phrase": "공간적 배열과 결합 관계",
+      "candidate_axis_count": 2,
+      "selected_best_axis_id": "S004_A01",
+      "pruned_axis_ids": [
+        "S004_A02"
+      ],
+      "best_axis_selection_reason": "sentence-specificity highest",
+      "expansion_axes_used": [
+        "S004_A01"
+      ],
+      "best_papers": [
+        "S004_A01"
+      ],
+      "key_passages": [
+        "selected support passage"
+      ],
+      "context_roles": [
+        "review_synthesis"
+      ],
+      "scope_limits": [
+        "mechanistic_only"
+      ],
+      "expansion_added": true,
+      "limitation_added": false,
+      "counter_added": false,
+      "pruned_axes": [
+        {
+          "axis_id": "S004_A02",
+          "status": "pruned_scope_mismatch"
+        }
+      ]
+    },
+    {
+      "sentence_id": "S005",
+      "original_text": "바로 이 지점에서 저는 낮은 엔트로피라는 표현을 하나의 개념적 도구로 사용해볼 수 있다고 생각합니다.",
+      "preserved": true,
+      "parent_key_noun_phrase": "",
+      "candidate_axis_count": 0,
+      "selected_best_axis_id": null,
+      "pruned_axis_ids": [],
+      "best_axis_selection_reason": "no_axis",
+      "expansion_axes_used": [],
+      "best_papers": [],
+      "key_passages": [],
+      "context_roles": [],
+      "scope_limits": [],
+      "expansion_added": false,
+      "limitation_added": false,
+      "counter_added": false,
+      "pruned_axes": []
+    }
+  ]
+}

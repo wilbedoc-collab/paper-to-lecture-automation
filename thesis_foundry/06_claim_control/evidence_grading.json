@@ -1,0 +1,82 @@
+{
+  "claim_id": "C001",
+  "claim_text": null,
+  "claim_role": "exploratory",
+  "claim_strength_ceiling": "L4",
+  "final_grade": "L1",
+  "grade_status": "WARN",
+  "active_evidence_count": 0,
+  "directness_profile": {
+    "support_highest": "unknown",
+    "counter_highest": "mechanistic"
+  },
+  "evidence_direction_profile": {
+    "support_count": 0,
+    "counter_count": 1,
+    "limitation_count": 0
+  },
+  "source_family_profile": {
+    "biomedical": 3,
+    "biomaterial": 1
+  },
+  "supporting_source_ids": [],
+  "counter_source_ids": [
+    "SRC003"
+  ],
+  "neutral_source_ids": [],
+  "anchor_source_ids": [
+    "SRC003"
+  ],
+  "limitations": [],
+  "retrieval_gaps": {
+    "promoted_fulltext_count": 4,
+    "parsed_source_count": 4,
+    "evidence_card_count": 4,
+    "semantic_pass_count": 0,
+    "salvage_count": 0,
+    "weak_abstract_linked_count": 0,
+    "hidden_evidence_linked_count": 1,
+    "proxy_only_count": 0
+  },
+  "guardrail_note": "biomaterial evidence does not upgrade clinical efficacy directly",
+  "downgrade_reasons": [
+    "zero_active_evidence",
+    "asymmetric_directness_counter_downgrade"
+  ],
+  "escalation_blockers": [
+    "no_direct_attach_point",
+    "no_direct_attach_point",
+    "no_direct_attach_point"
+  ],
+  "allowed_language": [
+    "currently unsupported",
+    "currently refuted by available evidence",
+    "no attachable active evidence remains"
+  ],
+  "forbidden_language": [
+    "proves",
+    "clinically proven",
+    "established benefit",
+    "clearly effective"
+  ],
+  "drafting_policy": "drop",
+  "downstream_ready": true,
+  "grade_basis_active_evidence_ids": [],
+  "grade_basis_approved_short_findings": [],
+  "downgraded_by_counter_or_limitation": true,
+  "excluded_from_grade_ids": [],
+  "supporting_pool_ids": [
+    "evidence_001",
+    "evidence_002",
+    "evidence_004"
+  ],
+  "escalation_blocked_ids": [
+    "evidence_001",
+    "evidence_002",
+    "evidence_004"
+  ],
+  "grading_guardrail_note": "zero_active_evidence; asymmetric_directness_counter_downgrade",
+  "original_claim_strength_ceiling": "L4",
+  "mutated_claim_strength_ceiling": "L4",
+  "ceiling_mutation_reason": ""
+}

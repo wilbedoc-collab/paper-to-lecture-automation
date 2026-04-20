@@ -1,0 +1,23 @@
+{
+  "run_id": "boundary_run_001",
+  "total_cases": 15,
+  "decision_accuracy": 0.333,
+  "false_promote_count": 4,
+  "false_reject_count": 0,
+  "borderline_mishandled_count": 8,
+  "axis_match_rate": 1.0,
+  "form_factor_match_rate": 0.933,
+  "handoff_precision": 0.778,
+  "reason_trace_coverage": 0.933,
+  "rejection_log_coverage": 1.0,
+  "rejection_reason_accuracy": 0.667,
+  "promotion_manifest_consistency": 1.0,
+  "handoff_consistency": 0.867,
+  "key_failure_patterns": [
+    "false_promote on weak title-positive cases",
+    "missing guardrail on form factor mismatch",
+    "borderline salvage/trace inconsistencies"
+  ],
+  "overall_assessment": "FAIL",
+  "next_action": "patch screening and guardrail policy before next stage"
+}

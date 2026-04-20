@@ -1,0 +1,15 @@
+{
+  "topic": "ECM과 longevity",
+  "question": "현재 ECM과 longevity의 연관성에 대한 연구 경향, 트렌드를 알고싶어",
+  "mode": "exploration_plus_candidate_thesis",
+  "source_policy": "pubmed_only",
+  "time_window": {
+    "start_year": 2015,
+    "end_year": 2026,
+    "prioritize_recent_years": true
+  },
+  "output_goal": "lecture",
+  "language": "ko",
+  "domain_focus": "regeneration / longevity / ECM",
+  "constraints": "탐색형으로 field mapping 우선"
+}

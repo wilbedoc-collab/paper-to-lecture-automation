@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "topic": "세포의 노화는 ECM과의 접촉면이 줄어드는 것과 밀접한 연관이 있고 세포가 ECM의 접합 면적을 넓히는 것은 항노화 치료의 한 방향이 될 수 있다",
+  "claim_count": 3,
+  "anchor_count": 4,
+  "downgraded_claims": [
+    "C003"
+  ],
+  "redacted_claims": [],
+  "truncated_sections_or_none": null,
+  "run_root": "/Users/ahnbot/.openclaw/workspace/thesis_foundry",
+  "lecture_anchor_coverage": "PASS",
+  "briefing_anchor_coverage": "PASS",
+  "unsupported_leakage": "NONE"
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "topic_id": "세포의-노화는-세포와-ecm의-접촉-표면적에-의해-결정된다-4264fd3227",
+  "validated_at": "2026-04-18T10:40:25.070011+00:00",
+  "total_screened_sources": 4,
+  "total_rejected_sources": 2,
+  "total_promoted_sources": 2,
+  "claim_quality": [
+    {
+      "claim_id": "C001",
+      "claim_type": "advocacy_thesis",
+      "screened_count": 4,
+      "promoted_count": 2,
+      "active_attachable_count": 2,
+      "counter_or_limitation_present": true,
+      "therapeutic_overreach_risk": false,
+      "within_cap": true,
+      "highest_directness_promoted": "translational",
+      "downstream_ready": "WARN",
+      "claim_status": "PASS"
+    }
+  ],
+  "rejection_quality": {
+    "rejection_log_complete": true,
+    "unlogged_drop_count": 0,
+    "salvage_candidate_count": 1
+  },
+  "promotion_quality": {
+    "duplicate_promotion_count": 0,
+    "mechanistic_only_promotions_for_therapeutic": 0,
+    "proxy_only_claim_blocks": 0,
+    "biomaterial_overclaim_count": 0,
+    "weak_abstract_promotions": 0,
+    "hidden_evidence_exception_promotions": 0
+  },
+  "source_family_quality": {
+    "biomedical_count": 3,
+    "biomaterial_count": 1,
+    "expected_dual_axis": true,
+    "axis_gap_detected": false
+  },
+  "summary_alignment_quality": {
+    "active_evidence_match_rate": 1.0,
+    "promoted_source_match_rate": 1.0,
+    "exact_id_match_pass_rate": 1.0,
+    "gap_annotation_match_rate": 1.0,
+    "guardrail_note_presence_rate": 1.0
+  },
+  "salvage_usage": {
+    "count": 1,
+    "allowed": true
+  },
+  "issues": [],
+  "downstream_ready": true
+}

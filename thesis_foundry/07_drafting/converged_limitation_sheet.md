@@ -1,0 +1,2 @@
+다만, 여기서 말하는 연결은 직접적인 임상 효과를 뜻하지 않으며, 현재 수준에서는 conceptual, mechanistic, design extrapolation을 구분해서 읽어야 합니다. [Gap: no_direct_human_evidence] 다만 이 지점에는 추가 검토가 필요합니다.
+이 지점에서 정말 남는 질문은, 어떤 실험과 비교가 있어야 이 가설들을 더 좁고 검증 가능한 명제로 바꿀 수 있느냐는 점입니다. [Gap: no_claim_attachable_fulltext] 다만 이 지점에는 추가 검토가 필요합니다.

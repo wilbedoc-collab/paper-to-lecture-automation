@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-04-18T14:53:15.515664+00:00",
+  "goose_used_support_only": true,
+  "limitation_extract_only": true,
+  "briefing_hard_extraction": true,
+  "anchor_coverage_pass": true,
+  "ceiling_violations": [],
+  "accepted_count": 0,
+  "validator_pass_count": 0
+}

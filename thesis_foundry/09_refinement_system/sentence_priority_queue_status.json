@@ -1,0 +1,7 @@
+{
+  "usable": false,
+  "state": "stale",
+  "reason": "post_rollback_invalidation",
+  "source_state_hash": "1173d53593d49845e02f5db3add218b8974970cb9f1098c703ae648b5b9f316f",
+  "current_state_hash": "1173d53593d49845e02f5db3add218b8974970cb9f1098c703ae648b5b9f316f"
+}

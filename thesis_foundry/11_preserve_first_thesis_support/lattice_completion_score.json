@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "fragment_id": "S001_F01",
+      "lattice_type": "lineage_lattice",
+      "supporting_source_count": 1,
+      "cross_source_count": 2,
+      "counter_source_count": 0,
+      "axis_coverage_ratio": 0.67,
+      "completion_score": 0.55,
+      "completion_level": "sufficient"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F01",
+      "lattice_type": "comparison_lattice",
+      "supporting_source_count": 2,
+      "cross_source_count": 2,
+      "counter_source_count": 1,
+      "axis_coverage_ratio": 0.75,
+      "completion_score": 0.82,
+      "completion_level": "strong"
+    }
+  ]
+}

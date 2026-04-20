@@ -1,0 +1,31 @@
+[
+  {
+    "cluster_name": "ECM-노화연결",
+    "description": "ECM-노화연결 관련 반복 주제",
+    "representative_items": [
+      "The Hyaluronidase, TMEM2, Promotes ER Homeostasis and Longevity Independent of the UPRER.",
+      "Cardiovascular Aging.",
+      "Matrikines as mediators of tissue remodelling."
+    ],
+    "tier_distribution": {
+      "Tier 1": 17,
+      "Tier 2": 0
+    },
+    "confidence_score": 6.59,
+    "relevance_to_main_topic": "high"
+  },
+  {
+    "cluster_name": "기초 ECM biology",
+    "description": "기초 ECM biology 관련 반복 주제",
+    "representative_items": [
+      "Stabilisation of extracellular matrix is crucial to rapamycin-mediated life span increase in Marfan mgR/mgR mice.",
+      "Biofabrication, biochemical profiling, and in vitro applications of salivary gland decellularized matrices via magnetic bioassembly platforms."
+    ],
+    "tier_distribution": {
+      "Tier 1": 2,
+      "Tier 2": 0
+    },
+    "confidence_score": 5.0,
+    "relevance_to_main_topic": "medium"
+  }
+]

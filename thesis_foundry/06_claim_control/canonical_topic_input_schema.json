@@ -1,0 +1,26 @@
+{
+  "schema_name": "lecture_topic_input_v1",
+  "required": [
+    "topic_id",
+    "topic_class",
+    "topic_text",
+    "domain_group"
+  ],
+  "topic_classes": [
+    "mechanism",
+    "pathogenesis",
+    "therapeutic_proposal",
+    "limitations"
+  ],
+  "domain_groups": [
+    "group_1_existing_ECM_aging",
+    "group_2_cross_domain_biomedical"
+  ],
+  "rules": {
+    "absolute_paths_only_at_runtime": true,
+    "no_implicit_field_backfill": true,
+    "shared_descriptor_contract_required": true,
+    "topic_class_aware_claim_decomposition_required": true,
+    "domain_bleed_check_required": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "overclaim_risk": 0,
+  "superiority_drift": 0,
+  "uncited_claim_sentences": 0,
+  "unsupported_sentences": 0,
+  "citation_evidence_mismatch": 0,
+  "mechanistic_to_clinical_overreach": 0,
+  "translational_relevance_misphrased_as_direct_proof": 0,
+  "claim_strength_drift": 0,
+  "thesis_alignment_risk": 0,
+  "comparison_axis_coverage": 28,
+  "proxy_drift_risk": 0,
+  "core_claim_overreach": 0,
+  "anti_aging_extension_risk": 0,
+  "head_to_head_status": "unknown",
+  "draft_mode": "comparison_supported",
+  "direct_vs_proxy_support_balance": {
+    "comparison_axis_mentions": 28,
+    "proxy_mentions": 4
+  },
+  "overclaim_hits": []
+}

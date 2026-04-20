@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "zero_hit_logging_enforced": true,
+  "token_boundary_enforced": true,
+  "fulltext_chunking_mandatory": true
+}

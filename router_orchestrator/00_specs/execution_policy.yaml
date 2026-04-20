@@ -1,0 +1,99 @@
+engine_transition_map:
+  exploration_mapper:
+    escalation_target: "candidate_thesis_adapter"
+    fallback_target: "broad_review_wrapper"
+
+  candidate_thesis_adapter:
+    escalation_target: "deep_thesis_builder"
+    fallback_target: "broad_review_wrapper"
+
+  broad_review_wrapper:
+    escalation_target: null
+    fallback_target: null
+
+transition_policy:
+  escalation_definition: "move to a deeper, heavier, or higher-precision reasoning engine"
+  fallback_definition: "move to a safer, shallower, or lower-risk alternative path"
+  require_explicit_transition_reason: true
+  write_transition_trace: true
+
+  deny_escalation_when:
+    - escalation_target_missing
+    - max_total_engine_hops_exceeded
+    - max_orchestration_depth_exceeded
+    - disallowed_misroute_detected
+
+  deny_fallback_when:
+    - fallback_target_missing
+    - missing_required_dependency
+    - payload_contract_violation_nonrecoverable
+    - disallowed_misroute_detected
+
+timeout_policy:
+  enabled: true
+  max_execution_time_per_subjob_seconds: 300
+  max_total_orchestration_time_seconds: 900
+  action_on_subjob_timeout: "kill_and_mark_failed_retryable"
+  action_on_workflow_timeout: "terminate_and_return_partial_success_if_possible"
+  timeout_error_code: "SUBJOB_TIMEOUT"
+  workflow_timeout_error_code: "WORKFLOW_TIMEOUT"
+
+  on_subjob_timeout:
+    write_checkpoint: true
+    write_trace: true
+    increment_retry_count: true
+    allow_retry_if_budget_remains: true
+
+  on_workflow_timeout:
+    final_status: partial_success
+    terminate_immediately: true
+    preserve_completed_outputs: true
+    write_audit: true
+    termination_reason: max_total_orchestration_time_exceeded
+
+state_persistence:
+  enabled: true
+  checkpoint_on_status_change: true
+  checkpoint_on_dispatch: true
+  checkpoint_on_subjob_start: true
+  checkpoint_on_subjob_success: true
+  checkpoint_on_subjob_failure: true
+  checkpoint_on_retry: true
+  checkpoint_on_fallback: true
+  checkpoint_on_escalation: true
+  checkpoint_on_termination: true
+
+  active_job_state_file: "04_outputs/active_jobs/job_state.json"
+  checkpoint_history_file: "04_outputs/active_jobs/checkpoint_history.jsonl"
+  per_subjob_state_pattern: "04_outputs/active_jobs/subjob_state_{job_id}.json"
+
+  require_process_lock: true
+  lock_file_pattern: "04_outputs/active_jobs/.lock_{job_id}"
+  lock_scope: "request_id"
+
+  on_lock_acquisition_failure:
+    action: "abort_immediately_with_concurrent_execution_error"
+    final_status: failed_controlled
+    error_code: "CONCURRENT_EXECUTION_DETECTED"
+    write_trace: true
+    write_audit: true
+
+  on_stale_lock_detected:
+    allow_recovery: true
+    recovery_rule: "recover_only_if_owner_process_missing_and_lock_ttl_exceeded"
+    stale_lock_ttl_seconds: 600
+    write_trace: true
+
+failure_codes:
+  - ENGINE_UNAVAILABLE
+  - PAYLOAD_MISSING
+  - PAYLOAD_EMPTY
+  - CONTRACT_MISMATCH
+  - HARD_LIMIT_EXCEEDED
+  - CIRCULAR_HANDOFF
+  - DISALLOWED_MISROUTE
+  - SUBJOB_TIMEOUT
+  - WORKFLOW_TIMEOUT
+  - CONCURRENT_EXECUTION_DETECTED
+  - STALE_LOCK_RECOVERY_FAILED
+  - MISSING_REQUIRED_DEPENDENCY

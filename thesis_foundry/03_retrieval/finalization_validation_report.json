@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-04-18T14:53:15.317781+00:00",
+  "topic_id": "노화는-세포와-ecm의-접촉면의-감소로-나타나며-접촉면의-증가는-노화의--caa75e6f5b",
+  "rounds_used": 2,
+  "downstream_ready": "WARN",
+  "critical_warning": {
+    "fallback_proxy_only_forced": false,
+    "ambiguous_only_promotion_used": true
+  },
+  "schema_valid": true
+}

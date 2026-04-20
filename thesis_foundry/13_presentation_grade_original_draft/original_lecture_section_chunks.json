@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-04-19T15:53:31.255180+00:00",
+  "generation_mode": "planner_first_section_by_section",
+  "planner_verdict": "PASS",
+  "chunk_count": 7,
+  "items": [
+    {
+      "chunk_id": "opening",
+      "order": 1,
+      "target_token_cap": 230,
+      "actual_token_estimate": 61,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "청중을 깨우고 오늘 강의가 기존 제품 설명이 아니라 기준 재정의라는 점을 선언",
+      "evidence_axis": [],
+      "text": "오늘의 논점은 노화를 시간의 문제가 아니라 interface의 문제로 읽을 수 있느냐입니다. 노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다라는 문장을 그 출발점으로 삼아보겠습니다. 핵심 개념은 세포와 ECM 사이의 접촉면이 단순 면적이 아니라 부착, 신호, 기계적 읽기의 총합이라는 점입니다. 이 문장이 흥미로운 이유는 노화를 구조 붕괴가 아니라 관계 붕괴로 다시 읽게 만들기 때문입니다."
+    },
+    {
+      "chunk_id": "concept_framing",
+      "order": 2,
+      "target_token_cap": 235,
+      "actual_token_estimate": 48,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "노화를 세포-ECM interface 문제로 읽는 프레임 제시",
+      "evidence_axis": [
+        "cell_ecm_interface",
+        "aging_microenvironment"
+      ],
+      "text": "이 섹션의 역할은 노화를 세포-ECM interface 문제로 읽는 프레임 제시입니다. 핵심 개념은 세포와 ECM 사이의 접촉면이 단순 면적이 아니라 부착, 신호, 기계적 읽기의 총합이라는 점입니다. 접촉면 감소 부착/신호 감소 결국 여기서 중요한 것은 이 입력문을 generic ECM 설명이 아니라 고유한 개념 축으로 세우는 일입니다."
+    },
+    {
+      "chunk_id": "thesis_declaration",
+      "order": 3,
+      "target_token_cap": 225,
+      "actual_token_estimate": 70,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "접촉면 감소 가설을 항노화 해석축으로 선언",
+      "evidence_axis": [
+        "mechanistic_hypothesis",
+        "translation_axis"
+      ],
+      "text": "제가 오늘 밀고 싶은 논지는 분명합니다. 이 문장이 흥미로운 이유는 노화를 구조 붕괴가 아니라 관계 붕괴로 다시 읽게 만들기 때문입니다. 이 문장이 흥미로운 이유는 노화를 구조 붕괴가 아니라 관계 붕괴로 다시 읽게 만들기 때문입니다.이 아니라면, 적어도 노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다라는 문장은 기존 평가 기준을 흔드는 강한 문제제기입니다. 노화=interface weakening 항노화=interface recovery direction"
+    },
+    {
+      "chunk_id": "mechanism_theory",
+      "order": 4,
+      "target_token_cap": 245,
+      "actual_token_estimate": 43,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "cell adhesion, mechanotransduction, ECM signaling으로 논지 전개",
+      "evidence_axis": [
+        "adhesion",
+        "mechanotransduction",
+        "matrix_signal"
+      ],
+      "text": "기전으로 내려가 보겠습니다. 세포는 ECM과의 접촉을 통해 자신이 어디에 있고 어떻게 행동해야 하는지를 배웁니다. 세포 부착 신호 전달 구조-기능 연동 그래서 이 섹션은 단순 설명이 아니라 이 입력문이 왜 mechanistic claim 또는 mechanistic frame이 되는지를 보여줘야 합니다."
+    },
+    {
+      "chunk_id": "evidence_comparison",
+      "order": 5,
+      "target_token_cap": 245,
+      "actual_token_estimate": 45,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "접촉면 회복이 왜 단순 볼륨 보충과 다른지 비교",
+      "evidence_axis": [
+        "structural_vs_functional",
+        "interface_proxy"
+      ],
+      "text": "근거와 비교는 여기서 갈립니다. 그래서 비교의 기준도 단순 볼륨이 아니라 interface 회복 여부로 이동해야 합니다. 공간 점유 vs interface recovery 기능 회복 방향 따라서 이 섹션의 핵심은 같은 ECM 일반론을 반복하는 것이 아니라, 이 thesis가 요구하는 비교축을 분명히 세우는 것입니다."
+    },
+    {
+      "chunk_id": "counter_reversal",
+      "order": 6,
+      "target_token_cap": 230,
+      "actual_token_estimate": 39,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "causality jump 반론을 제한적 기전 명제로 낮추고 유지",
+      "evidence_axis": [
+        "causality_gap",
+        "proof_boundary"
+      ],
+      "text": "가장 큰 반론은 분명합니다. 다만 접촉면 감소를 노화의 대표 현상으로 단정하는 순간 causality jump가 생깁니다. 대표 현상 단정 금지 중요 축으로 재정의 하지만 좋은 thesis는 여기서 무너지지 않습니다. 오히려 어떤 증명이 더 필요한지를 더 분명하게 드러냅니다."
+    },
+    {
+      "chunk_id": "conclusion",
+      "order": 7,
+      "target_token_cap": 225,
+      "actual_token_estimate": 41,
+      "status": "generated_and_appended",
+      "section_adequacy": "too_short",
+      "planner_applied": true,
+      "section_role": "닫힌 판정이 아니라 다음 질문을 남기는 강한 정리",
+      "evidence_axis": [],
+      "text": "정리하겠습니다. 이 thesis의 가치는 완성된 결론이 아니라 항노화를 어떤 인터페이스 축으로 다시 설계할 것인가를 묻게 만든다는 데 있습니다. 이 입력문은 아직 닫힌 판정문이 아닙니다. 하지만 바로 그렇기 때문에 앞으로 무엇을 비교하고 어떤 근거를 더 모아야 하는지를 더 날카롭게 남깁니다."
+    }
+  ]
+}

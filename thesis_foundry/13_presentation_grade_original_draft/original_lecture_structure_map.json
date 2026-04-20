@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-04-19T15:53:31.253954+00:00",
+  "generation_mode": "planner_first_section_by_section",
+  "adaptive_structure_used": false,
+  "canonical_chunk_ids": [
+    "opening",
+    "concept_framing",
+    "thesis_declaration",
+    "mechanism_theory",
+    "evidence_comparison",
+    "counter_reversal",
+    "conclusion"
+  ],
+  "target_runtime": "local_macminibot",
+  "local_output_token_cap_range": {
+    "max": 250
+  },
+  "section_adequacy_min": 220,
+  "topic_text": "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다",
+  "speaker_persona_profile": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/speaker_persona_profile.json",
+  "planner_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/13_presentation_grade_original_draft/thesis_specific_writer_plan.json",
+  "intent_map_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/13_presentation_grade_original_draft/section_intent_map.json",
+  "source_inputs": {
+    "topic": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/01_intake/topic_spec.json",
+    "retrieval_summary": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_retrieval/claim_retrieval_summary.json",
+    "evidence_cards": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/04_evidence/evidence_cards.json"
+  },
+  "evidence_card_count": 4,
+  "retrieval_summary_present": true,
+  "sections": [
+    {
+      "chunk_id": "opening",
+      "order": 1,
+      "required_equivalent": "opening",
+      "target_token_cap": 230
+    },
+    {
+      "chunk_id": "concept_framing",
+      "order": 2,
+      "required_equivalent": "body",
+      "target_token_cap": 235
+    },
+    {
+      "chunk_id": "thesis_declaration",
+      "order": 3,
+      "required_equivalent": "thesis",
+      "target_token_cap": 225
+    },
+    {
+      "chunk_id": "mechanism_theory",
+      "order": 4,
+      "required_equivalent": "body",
+      "target_token_cap": 245
+    },
+    {
+      "chunk_id": "evidence_comparison",
+      "order": 5,
+      "required_equivalent": "body",
+      "target_token_cap": 245
+    },
+    {
+      "chunk_id": "counter_reversal",
+      "order": 6,
+      "required_equivalent": "counter",
+      "target_token_cap": 230
+    },
+    {
+      "chunk_id": "conclusion",
+      "order": 7,
+      "required_equivalent": "conclusion",
+      "target_token_cap": 225
+    }
+  ]
+}

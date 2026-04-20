@@ -1,0 +1,9 @@
+{
+  "modes": [
+    "lecture",
+    "briefing",
+    "slide_notes",
+    "investor_memo",
+    "academic_summary"
+  ]
+}

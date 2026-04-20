@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "support": false,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S002",
+      "support": true,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S003",
+      "support": true,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S004",
+      "support": false,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S005",
+      "support": false,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S006",
+      "support": false,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S007",
+      "support": false,
+      "counter_checked": true,
+      "gap_checked": true
+    },
+    {
+      "sentence_id": "S008",
+      "support": false,
+      "counter_checked": true,
+      "gap_checked": true
+    }
+  ]
+}

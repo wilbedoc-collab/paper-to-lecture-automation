@@ -1,0 +1,8 @@
+{
+  "run_id": "smoke_revalidation_001",
+  "smoke_status": "PASS",
+  "key_traces_present": true,
+  "parsing_handoff_only_promoted_sources": true,
+  "downstream_ready_status": "WARN",
+  "overall_assessment": "PASS"
+}

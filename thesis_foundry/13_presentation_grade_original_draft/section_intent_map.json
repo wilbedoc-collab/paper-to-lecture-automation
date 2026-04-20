@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-04-19T15:53:31.219781+00:00",
+  "items": [
+    {
+      "section_id": "opening",
+      "order": 1,
+      "section_role": "청중을 깨우고 오늘 강의가 기존 제품 설명이 아니라 기준 재정의라는 점을 선언",
+      "why_this_section_for_this_thesis": "청중을 깨우고 오늘 강의가 기존 제품 설명이 아니라 기준 재정의라는 점을 선언",
+      "must_cover_points": [],
+      "avoid_generic_path": [
+        "generic_ecm_intro",
+        "safe_balanced_preface"
+      ],
+      "evidence_axis": [],
+      "handoff_tension_to_next": "next section must deepen the thesis without collapsing into generic ECM lecture"
+    },
+    {
+      "section_id": "concept_framing",
+      "order": 2,
+      "section_role": "노화를 세포-ECM interface 문제로 읽는 프레임 제시",
+      "why_this_section_for_this_thesis": "노화를 세포-ECM interface 문제로 읽는 프레임 제시",
+      "must_cover_points": [
+        "접촉면 감소",
+        "부착/신호 감소"
+      ],
+      "avoid_generic_path": [
+        "generic_ecm_generalization"
+      ],
+      "evidence_axis": [
+        "cell_ecm_interface",
+        "aging_microenvironment"
+      ],
+      "handoff_tension_to_next": "이 가설이 왜 의미 있는가"
+    },
+    {
+      "section_id": "thesis_declaration",
+      "order": 3,
+      "section_role": "접촉면 감소 가설을 항노화 해석축으로 선언",
+      "why_this_section_for_this_thesis": "접촉면 감소 가설을 항노화 해석축으로 선언",
+      "must_cover_points": [
+        "노화=interface weakening",
+        "항노화=interface recovery direction"
+      ],
+      "avoid_generic_path": [
+        "generic_ecm_generalization"
+      ],
+      "evidence_axis": [
+        "mechanistic_hypothesis",
+        "translation_axis"
+      ],
+      "handoff_tension_to_next": "실제 기전 축을 풀어야 함"
+    },
+    {
+      "section_id": "mechanism_theory",
+      "order": 4,
+      "section_role": "cell adhesion, mechanotransduction, ECM signaling으로 논지 전개",
+      "why_this_section_for_this_thesis": "cell adhesion, mechanotransduction, ECM signaling으로 논지 전개",
+      "must_cover_points": [
+        "세포 부착",
+        "신호 전달",
+        "구조-기능 연동"
+      ],
+      "avoid_generic_path": [
+        "generic_ecm_generalization"
+      ],
+      "evidence_axis": [
+        "adhesion",
+        "mechanotransduction",
+        "matrix_signal"
+      ],
+      "handoff_tension_to_next": "이 가설을 어떤 비교로 읽어야 하나"
+    },
+    {
+      "section_id": "evidence_comparison",
+      "order": 5,
+      "section_role": "접촉면 회복이 왜 단순 볼륨 보충과 다른지 비교",
+      "why_this_section_for_this_thesis": "접촉면 회복이 왜 단순 볼륨 보충과 다른지 비교",
+      "must_cover_points": [
+        "공간 점유 vs interface recovery",
+        "기능 회복 방향"
+      ],
+      "avoid_generic_path": [
+        "generic_ecm_generalization"
+      ],
+      "evidence_axis": [
+        "structural_vs_functional",
+        "interface_proxy"
+      ],
+      "handoff_tension_to_next": "치료 점프 비판을 받아야 함"
+    },
+    {
+      "section_id": "counter_reversal",
+      "order": 6,
+      "section_role": "causality jump 반론을 제한적 기전 명제로 낮추고 유지",
+      "why_this_section_for_this_thesis": "causality jump 반론을 제한적 기전 명제로 낮추고 유지",
+      "must_cover_points": [
+        "대표 현상 단정 금지",
+        "중요 축으로 재정의"
+      ],
+      "avoid_generic_path": [
+        "generic_ecm_generalization"
+      ],
+      "evidence_axis": [
+        "causality_gap",
+        "proof_boundary"
+      ],
+      "handoff_tension_to_next": "결론은 질문으로 남겨야 함"
+    },
+    {
+      "section_id": "conclusion",
+      "order": 7,
+      "section_role": "닫힌 판정이 아니라 다음 질문을 남기는 강한 정리",
+      "why_this_section_for_this_thesis": "닫힌 판정이 아니라 다음 질문을 남기는 강한 정리",
+      "must_cover_points": [],
+      "avoid_generic_path": [
+        "soft_summary",
+        "review_note_tone"
+      ],
+      "evidence_axis": [],
+      "handoff_tension_to_next": "next section must deepen the thesis without collapsing into generic ECM lecture"
+    }
+  ]
+}

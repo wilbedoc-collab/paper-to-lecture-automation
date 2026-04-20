@@ -1,0 +1,36 @@
+{
+  "lecture": {
+    "forbidden_tone": [
+      "overclaim"
+    ],
+    "forbidden_claim_type": []
+  },
+  "briefing": {
+    "forbidden_tone": [
+      "overclaim"
+    ],
+    "forbidden_claim_type": []
+  },
+  "slide_notes": {
+    "forbidden_tone": [
+      "flourish"
+    ],
+    "forbidden_claim_type": [
+      "unsupported_therapeutic"
+    ]
+  },
+  "investor_memo": {
+    "forbidden_tone": [
+      "miraculous"
+    ],
+    "forbidden_claim_type": [
+      "unsupported_therapeutic"
+    ]
+  },
+  "academic_summary": {
+    "forbidden_tone": [
+      "promotional"
+    ],
+    "forbidden_claim_type": []
+  }
+}

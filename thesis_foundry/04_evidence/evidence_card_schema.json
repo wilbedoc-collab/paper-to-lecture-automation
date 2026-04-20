@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PLA Evidence Card Schema v1",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "paper_id",
+    "pmid",
+    "title",
+    "evidence_role",
+    "claim_text",
+    "short_finding",
+    "source_scope",
+    "directness",
+    "confidence",
+    "source_chunks",
+    "artifact_md_path",
+    "note"
+  ],
+  "properties": {
+    "evidence_id": {"type": "string"},
+    "paper_id": {"type": "string"},
+    "pmid": {"type": ["string", "null"]},
+    "title": {"type": "string"},
+    "evidence_role": {
+      "type": "string",
+      "enum": ["direct_support", "mechanism_support", "proxy_support", "counter", "noise"]
+    },
+    "claim_text": {"type": "string"},
+    "short_finding": {"type": "string"},
+    "source_scope": {
+      "type": "string",
+      "enum": ["human", "animal", "in_vitro", "review", "mixed"]
+    },
+    "directness": {
+      "type": "string",
+      "enum": ["direct", "indirect", "inferred"]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "source_chunks": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "artifact_md_path": {"type": "string"},
+    "note": {"type": "string"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "boundary_revalidation_001",
+  "decision_accuracy": 1.0,
+  "false_promote_count": 0,
+  "false_reject_count": 0,
+  "borderline_mishandled_count": 0,
+  "handoff_precision": 1.0,
+  "overall_assessment": "PASS"
+}

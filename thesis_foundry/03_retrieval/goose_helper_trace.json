@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-04-18T14:53:15.319299+00:00",
+  "items": [
+    {
+      "source_id": "SRC001",
+      "invoked": false,
+      "accepted": false,
+      "bypass_reason": "short_or_clear_abstract"
+    },
+    {
+      "source_id": "SRC002",
+      "invoked": false,
+      "accepted": false,
+      "bypass_reason": "short_or_clear_abstract"
+    },
+    {
+      "source_id": "SRC003",
+      "invoked": false,
+      "accepted": false,
+      "bypass_reason": "short_or_clear_abstract"
+    },
+    {
+      "source_id": "SRC004",
+      "invoked": true,
+      "accepted": true,
+      "bypass_reason": ""
+    }
+  ]
+}

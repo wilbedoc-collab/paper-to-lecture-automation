@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-04-18T16:52:59.441561+00:00",
+  "items": [
+    {
+      "source": "C001",
+      "sentence_type": "exploratory_hypothesis_line",
+      "rendered": "세포-ECM 접촉 감소는 노화를 해석하는 하나의 탐색적 가설 축으로 볼 수 있습니다."
+    },
+    {
+      "source": "C002",
+      "sentence_type": "exploratory_hypothesis_line",
+      "rendered": "ECM과의 접촉면과 부착 신호의 감소는 노화 관련 미세환경 변화를 읽는 하나의 기전적 실마리로 생각해볼 수 있습니다."
+    },
+    {
+      "source": "C003",
+      "sentence_type": "exploratory_hypothesis_line",
+      "rendered": "세포의 ECM 접촉면을 넓히는 전략은 항노화 개입을 직접 입증한다기보다, 앞으로 검토해볼 만한 가설적 방향으로 남아 있습니다."
+    },
+    {
+      "source": "T001",
+      "sentence_type": "product_extrapolation_line",
+      "rendered": "이제 설계의 관점으로 옮겨가면, \"micronized hADM은 sheet형 hADM에서 나타나는 모든 재생기전을 접촉면을 폭발적으로 증가시키는 방법으로 극대화한다\"라는 가설은 설계상 특정 재생기전을 더 크게 드러내는 구조일 수 있습니다."
+    }
+  ]
+}

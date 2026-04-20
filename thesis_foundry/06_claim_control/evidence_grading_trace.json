@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-04-18T14:53:15.489277+00:00",
+  "claims": [
+    {
+      "claim_id": "C001",
+      "active_ids": [],
+      "supporting_pool_ids": [
+        "evidence_001",
+        "evidence_002",
+        "evidence_004"
+      ],
+      "excluded_ids": [],
+      "base_grade": "L2",
+      "final_grade": "L1",
+      "ceiling": "L4",
+      "downgrade_reasons": [
+        "zero_active_evidence",
+        "asymmetric_directness_counter_downgrade"
+      ]
+    }
+  ]
+}

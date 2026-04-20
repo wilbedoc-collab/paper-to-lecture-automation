@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "items": []
+    },
+    {
+      "sentence_id": "S002",
+      "items": []
+    },
+    {
+      "sentence_id": "S003",
+      "items": []
+    },
+    {
+      "sentence_id": "S004",
+      "items": []
+    },
+    {
+      "sentence_id": "S005",
+      "items": []
+    },
+    {
+      "sentence_id": "S006",
+      "items": []
+    },
+    {
+      "sentence_id": "S007",
+      "items": []
+    },
+    {
+      "sentence_id": "S008",
+      "items": []
+    },
+    {
+      "sentence_id": "S009",
+      "items": []
+    },
+    {
+      "sentence_id": "S010",
+      "items": []
+    },
+    {
+      "sentence_id": "S011",
+      "items": []
+    },
+    {
+      "sentence_id": "S012",
+      "items": []
+    },
+    {
+      "sentence_id": "S013",
+      "items": []
+    },
+    {
+      "sentence_id": "S014",
+      "items": []
+    },
+    {
+      "sentence_id": "S015",
+      "items": []
+    },
+    {
+      "sentence_id": "S016",
+      "items": []
+    }
+  ],
+  "chunking_mandatory": true,
+  "chunk_units": [
+    "title",
+    "abstract",
+    "introduction",
+    "results",
+    "discussion",
+    "limitation",
+    "figure legend",
+    "supplement"
+  ]
+}

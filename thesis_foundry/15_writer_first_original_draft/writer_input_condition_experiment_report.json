@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-04-19T17:06:56.696785+00:00",
+  "items": [
+    {
+      "arm_id": "A",
+      "arm": "thesis_only",
+      "packet_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_thesis_only.json",
+      "output_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/experiment_arm_A_thesis_only.md",
+      "word_count": 140,
+      "target_15min_hit": false,
+      "shortfall_reason": "single-pass free writer did not sustain longform expansion"
+    },
+    {
+      "arm_id": "B",
+      "arm": "thesis_plus_logic_seed",
+      "packet_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_logic_seed.json",
+      "output_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/experiment_arm_B_logic_seed.md",
+      "word_count": 180,
+      "target_15min_hit": false,
+      "shortfall_reason": "single-pass free writer did not sustain longform expansion"
+    },
+    {
+      "arm_id": "C",
+      "arm": "thesis_plus_logic_seed_plus_audience",
+      "packet_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_logic_seed_audience.json",
+      "output_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/experiment_arm_C_logic_seed_audience.md",
+      "word_count": 178,
+      "target_15min_hit": false,
+      "shortfall_reason": "single-pass free writer did not sustain longform expansion"
+    },
+    {
+      "arm_id": "D",
+      "arm": "thesis_plus_raw_evidence_packet",
+      "packet_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_raw_evidence.json",
+      "output_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/experiment_arm_D_raw_evidence.md",
+      "word_count": 143,
+      "target_15min_hit": false,
+      "shortfall_reason": "single-pass free writer did not sustain longform expansion"
+    },
+    {
+      "arm_id": "E",
+      "arm": "thesis_plus_logic_seed_plus_title",
+      "packet_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/writer_input_packet_logic_seed_title.json",
+      "output_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/experiment_arm_E_logic_seed_title.md",
+      "word_count": 160,
+      "target_15min_hit": false,
+      "shortfall_reason": "single-pass free writer did not sustain longform expansion"
+    }
+  ],
+  "status": "PASS"
+}

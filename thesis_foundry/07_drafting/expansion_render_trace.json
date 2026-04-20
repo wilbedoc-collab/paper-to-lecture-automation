@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "parent_sentence_id": "S001",
+      "parent_anchor": null,
+      "child_axis_ids": [],
+      "child_axis_anchors": [],
+      "hierarchy_valid": true
+    },
+    {
+      "parent_sentence_id": "S002",
+      "parent_anchor": null,
+      "child_axis_ids": [],
+      "child_axis_anchors": [],
+      "hierarchy_valid": true
+    },
+    {
+      "parent_sentence_id": "S003",
+      "parent_anchor": null,
+      "child_axis_ids": [
+        "S003_A01"
+      ],
+      "child_axis_anchors": [
+        "[Axis: structural_cue | Source: P0002 | Scope: mechanistic_only]"
+      ],
+      "hierarchy_valid": true
+    },
+    {
+      "parent_sentence_id": "S004",
+      "parent_anchor": null,
+      "child_axis_ids": [
+        "S004_A01"
+      ],
+      "child_axis_anchors": [
+        "[Axis: structural_cue | Source: P0003 | Scope: mechanistic_only]"
+      ],
+      "hierarchy_valid": true
+    },
+    {
+      "parent_sentence_id": "S005",
+      "parent_anchor": null,
+      "child_axis_ids": [],
+      "child_axis_anchors": [],
+      "hierarchy_valid": true
+    }
+  ]
+}

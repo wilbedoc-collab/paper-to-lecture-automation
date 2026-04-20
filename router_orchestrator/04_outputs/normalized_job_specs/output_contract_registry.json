@@ -1,0 +1,3 @@
+{
+  "raw_text": "modes:\n  thesis_mode:\n    required_outputs:\n      - weighted_evidence_table\n      - advocacy_lecture_script\n      - sentence_cited_lecture\n      - boundary_guard_report\n  exploration_mode:\n    required_outputs:\n      - topic_map.yaml\n      - source_policy.yaml\n      - queries_pubmed.json\n      - theme_clusters.json\n      - signal_vs_noise_report.md\n      - trend_mapping_report.md\n      - candidate_theses.md\n      - candidate_thesis_handoff.json\n  broad_review_mode:\n    required_outputs:\n      - review_outline.md\n      - review_script_safe.md\n      - review_reference_pack.md\nrule:\n  do_not_flatten_source_credibility: true\n"
+}

@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-04-18T16:52:59.464867+00:00",
+  "status": "PASS",
+  "accepted_count": 8,
+  "reverted_count": 0,
+  "release_mode_locked": true,
+  "prompt_binding_present": true,
+  "empirical_upgrade_count": 0,
+  "anchor_spoofing_detected": false,
+  "mapping_mode": "span_tag_nm",
+  "counter_preserved": true,
+  "limitation_preserved": true
+}

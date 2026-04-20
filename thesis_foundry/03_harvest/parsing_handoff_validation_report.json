@@ -1,0 +1,51 @@
+{
+  "status": "BLOCKED",
+  "topic_id": "unknown_topic",
+  "handoff_version": "v1.1",
+  "validated_at": "2026-04-18T14:53:15.366554+00:00",
+  "total_sources": 4,
+  "passed_sources": 2,
+  "warned_sources": 0,
+  "blocked_sources": 2,
+  "salvage_override_count": 0,
+  "claim_coverage": [
+    {
+      "claim_id": "C001",
+      "handoff_source_count": 4,
+      "directness_mix": {},
+      "direction_mix": {},
+      "has_counter_or_limitation": false,
+      "within_cap": true
+    }
+  ],
+  "source_family_balance": {
+    "biomedical": 3,
+    "biomaterial": 1
+  },
+  "trace_completeness": {
+    "reason_for_promotion_present_rate": 1.0,
+    "guardrail_note_present_rate": 0.25,
+    "directness_present_rate": 1.0,
+    "direction_present_rate": 1.0,
+    "source_family_present_rate": 1.0,
+    "strict_equivalence_pass_rate": 1.0
+  },
+  "issues": [
+    {
+      "severity": "BLOCKED",
+      "code": "FILE_NOT_FOUND_OR_DOWNLOAD_PENDING",
+      "source_id": "SRC001",
+      "claim_id": "C001",
+      "message": "source file not parser-ready"
+    },
+    {
+      "severity": "BLOCKED",
+      "code": "FILE_NOT_FOUND_OR_DOWNLOAD_PENDING",
+      "source_id": "SRC003",
+      "claim_id": "C001",
+      "message": "source file not parser-ready"
+    }
+  ],
+  "repairable": true,
+  "parser_ready": false
+}

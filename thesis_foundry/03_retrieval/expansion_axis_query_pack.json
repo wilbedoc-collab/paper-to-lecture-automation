@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "axis_id": "S002_A01",
+      "parent_sentence_id": "S002",
+      "axis_type": "frame_only",
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ],
+      "axis_search_terms": [
+        "frame_only",
+        "이 문장을 개념 프레임으로만 유지하려면 무엇이 필요한가"
+      ]
+    },
+    {
+      "axis_id": "S003_A01",
+      "parent_sentence_id": "S003",
+      "axis_type": "structural_cue",
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ],
+      "axis_search_terms": [
+        "structural_order",
+        "세포가 읽는 3D 구조/배열 신호는 무엇인가"
+      ]
+    },
+    {
+      "axis_id": "S004_A01",
+      "parent_sentence_id": "S004",
+      "axis_type": "structural_cue",
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ],
+      "axis_search_terms": [
+        "structural_order",
+        "세포가 읽는 3D 구조/배열 신호는 무엇인가"
+      ]
+    },
+    {
+      "axis_id": "S004_A02",
+      "parent_sentence_id": "S004",
+      "axis_type": "tissue_response",
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ],
+      "axis_search_terms": [
+        "cell_environment_relation",
+        "세포와 주변 환경의 관계는 어떻게 재조정되는가"
+      ]
+    }
+  ]
+}

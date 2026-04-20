@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-04-19T15:23:30.447069+00:00",
+  "status": "PASS",
+  "checks": {
+    "chunked_generation_used": true,
+    "postprocess_numbering_used": true,
+    "no_fabricated_citation_or_numeric_claim": true,
+    "citation_placeholders_logged_when_needed": true,
+    "adaptive_structure_gate_passed_if_used": true
+  },
+  "blocked_reasons": [],
+  "local_output_token_cap_range": {
+    "max": 250
+  },
+  "section_adequacy_min": 220,
+  "section_adequacy": [
+    {
+      "chunk_id": "opening",
+      "actual_token_estimate": 168,
+      "section_adequacy": "too_short"
+    },
+    {
+      "chunk_id": "concept_framing",
+      "actual_token_estimate": 157,
+      "section_adequacy": "too_short"
+    },
+    {
+      "chunk_id": "thesis_declaration",
+      "actual_token_estimate": 108,
+      "section_adequacy": "too_short"
+    },
+    {
+      "chunk_id": "mechanism_theory",
+      "actual_token_estimate": 147,
+      "section_adequacy": "too_short"
+    },
+    {
+      "chunk_id": "evidence_comparison",
+      "actual_token_estimate": 111,
+      "section_adequacy": "too_short"
+    },
+    {
+      "chunk_id": "counter_reversal",
+      "actual_token_estimate": 121,
+      "section_adequacy": "too_short"
+    },
+    {
+      "chunk_id": "conclusion",
+      "actual_token_estimate": 113,
+      "section_adequacy": "too_short"
+    }
+  ]
+}

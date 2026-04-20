@@ -1,0 +1,164 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "sentence_text": "decellularized ECM은 왜 낮은 엔트로피의 물질이라는 발상을 가능하게 하는가.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.0,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S002",
+      "sentence_text": "오늘 제가 드리고 싶은 이야기는 어떤 확정적 임상 결론이 아니라 하나의 관점, 하나의 해석 프레임입니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S003",
+      "sentence_text": "decellularized ECM은 단순한 생체재료가 아니라 생체가 오랜 시간에 걸쳐 형성한 구조적 질서의 흔적을 상당 부분 유지하고 있는 물질로 이해해볼 수 있습니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S004",
+      "sentence_text": "즉 우리가 보고 있는 것은 성분의 혼합물이 아니라 세포가 살았던 자리에서 축적된 공간적 배열과 결합 관계, 그리고 미세환경의 구조입니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S005",
+      "sentence_text": "바로 이 지점에서 저는 낮은 엔트로피라는 표현을 하나의 개념적 도구로 사용해볼 수 있다고 생각합니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S006",
+      "sentence_text": "무질서한 분해 산물이나 단순 추출물과 비교했을 때, decellularized ECM은 조직 수준의 배열 정보와 기능적 관계를 더 많이 간직한 물질로 볼 수 있습니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S007",
+      "sentence_text": "왜 이것이 재생의학에서 중요할까요.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.0,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S008",
+      "sentence_text": "세포는 항상 주변 환경과의 관계 속에서 기능하며, 어디에 붙어 있는지와 어떤 신호를 받는지가 생존과 분화, 이동과 재생 반응에 영향을 줍니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S009",
+      "sentence_text": "그렇다면 재생을 돕는 좋은 물질이라는 것은 단지 생체적합성이 좋은 물질이 아니라 세포가 다시 의미 있는 관계를 형성할 수 있는 질서를 제공하는 물질이어야 할 수 있습니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S010",
+      "sentence_text": "저는 여기서 한 걸음 더 나아가 생명활동을 엔트로피 증가에 저항하며 구조와 기능을 유지하려는 활동으로 읽어볼 수 있다고 생각합니다.",
+      "trigger_type": "lineage_sensitive_framing",
+      "trigger_score": 0.67,
+      "ssot_lock_recommended": true,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": true
+    },
+    {
+      "sentence_id": "S011",
+      "sentence_text": "그렇다면 decellularized ECM은 질서가 한 번 구현되었던 상태를 세포에게 다시 제안하는 물질로 볼 수도 있습니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S012",
+      "sentence_text": "물론 이러한 표현이 곧바로 임상적 효능의 입증을 의미하는 것은 아니며, 현재 단계에서는 개념적 해석에 가깝습니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S013",
+      "sentence_text": "또한 ECM의 질서가 실제로 어느 수준까지 보존되는지와 그것이 실제 조직 회복에서 어떤 차이를 만드는지는 별개의 검증 과제입니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S014",
+      "sentence_text": "그럼에도 이 프레임은 우리가 재생물질을 평가하는 기준 자체를 바꿔놓을 수 있습니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": false,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S015",
+      "sentence_text": "여기서 남는 질문은 서로 다른 ECM 처리 방식이 구조적 질서를 얼마나 보존하는지, 그리고 그 질서의 보존 정도가 세포 반응과 실제 재생 결과에 어떤 차이를 만드는지입니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    },
+    {
+      "sentence_id": "S016",
+      "sentence_text": "따라서 제가 제안드리고 싶은 것은 결론이 아니라 하나의 시선이며, decellularized ECM을 생체가 남긴 질서의 응축체로 볼 수 있지 않을까 하는 물음입니다.",
+      "trigger_type": "declarative_core",
+      "trigger_score": 0.33,
+      "ssot_lock_recommended": false,
+      "fragment_split_required": true,
+      "comparison_lattice_required": false,
+      "lineage_branch_required": false
+    }
+  ]
+}

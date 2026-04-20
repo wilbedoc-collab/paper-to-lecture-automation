@@ -1,0 +1,6 @@
+{
+  "primary_question_type": "comparison_thesis",
+  "claim_strength_level": "hypothesis_level",
+  "selected_mode": "hypothetical_domain",
+  "mode_reason": "primary=comparison_thesis, strength=hypothesis_level"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": {
+    "preferred_agent_routing_logged": true,
+    "fallback_routing_trace_preserved": true,
+    "zero_hit_empty_state_logged": true,
+    "maximalist_stance_detector_executed": true,
+    "lattice_scoring_deterministic_threshold_applied": true,
+    "conflict_fallback_hierarchy_respected": true,
+    "panel_scripts_claim_bound_and_ceiling_safe": true
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "fragment_id": "S001_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S002",
+      "fragment_id": "S002_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S002",
+      "fragment_id": "S002_F02",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S003",
+      "fragment_id": "S003_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F02",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S005",
+      "fragment_id": "S005_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S006",
+      "fragment_id": "S006_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S006",
+      "fragment_id": "S006_F02",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S007",
+      "fragment_id": "S007_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S008",
+      "fragment_id": "S008_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S008",
+      "fragment_id": "S008_F02",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S008",
+      "fragment_id": "S008_F03",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S009",
+      "fragment_id": "S009_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S010",
+      "fragment_id": "S010_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S011",
+      "fragment_id": "S011_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S012",
+      "fragment_id": "S012_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S012",
+      "fragment_id": "S012_F02",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S013",
+      "fragment_id": "S013_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S014",
+      "fragment_id": "S014_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S015",
+      "fragment_id": "S015_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S015",
+      "fragment_id": "S015_F02",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S016",
+      "fragment_id": "S016_F01",
+      "support_status": "concept_supported_only"
+    },
+    {
+      "sentence_id": "S016",
+      "fragment_id": "S016_F02",
+      "support_status": "concept_supported_only"
+    }
+  ]
+}

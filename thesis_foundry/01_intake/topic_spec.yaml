@@ -1,0 +1,50 @@
+topic_id: "노화는-세포와-ecm의-접촉면의-감소로-나타나며-접촉면의-증가는-노화의--caa75e6f5b"
+source_input: "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다"
+safety_status: "safe"
+input_mode: "exploratory"
+legacy_input_mode: "exploratory_topic"
+project_track: "PLA_topic_intake_v1_3_final"
+normalized_topic:
+  ko: "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다"
+  en: "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다"
+route_hint: "exploration_mapper"
+legacy_route_hint: "exploration_mapper"
+confidence: 0.78
+warnings:
+preprocessing_used: false
+preprocessing_source: "raw_passthrough"
+preprocessing_artifact_path: ""
+generated_at: "2026-04-18T14:53:15.293548+00:00"
+validation_status: "PASS"
+incomplete: false
+domain_framework:
+  claim_domain: "theoretical"
+  max_supported_domain: "theoretical"
+  current_evidence_level: "abstract_only"
+exploration_question: "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다"
+theme_axes:
+  - "mechanism"
+  - "pathogenesis"
+  - "translation"
+open_questions:
+  - "핵심 기전 축은 무엇인가?"
+  - "원인과 결과를 어떻게 구분할 수 있는가?"
+  - "어떤 연구 축으로 강의 구성이 가능한가?"
+seed_queries:
+  -
+    query: "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다"
+    intent: "supportive"
+    target_bucket: "core"
+  -
+    query: "ECM aging mechanism review"
+    intent: "neutral_validation"
+    target_bucket: "mechanism"
+  -
+    query: "cell aging matrix interaction review"
+    intent: "neutral_validation"
+    target_bucket: "proxy"
+evidence_needs:
+  - "overview review"
+  - "mechanistic framing"
+missing_fields:
+schema_path: "/Users/ahnbot/.openclaw/workspace/router_orchestrator/02_shared/topic_spec_schema.json"

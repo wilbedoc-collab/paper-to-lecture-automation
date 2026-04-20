@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-04-18T16:52:59.397206+00:00",
+  "claims": [
+    {
+      "claim_id": "C001",
+      "original_claim_text": "세포-ECM 접촉 감소는 세포 기능 저하 및 노화 관련 변화와 연결될 수 있다.",
+      "original_ceiling": "L4",
+      "evidence_profile_summary": {
+        "active_evidence_count": 0,
+        "counter_evidence_count": 1
+      },
+      "retrieval_gaps": [
+        "no_claim_attachable_fulltext",
+        "no_direct_human_evidence"
+      ],
+      "prohibited_overreach_hits": [],
+      "salvage_attempt_order": [
+        "direct_claim_line",
+        "conservative_claim_line",
+        "mechanistic_implication_line",
+        "exploratory_hypothesis_line",
+        "open_question_line",
+        "drop"
+      ],
+      "selected_sentence_type": "exploratory_hypothesis_line",
+      "selected_wording_band": "가설을 제기할 수 있다",
+      "limitation_required": true,
+      "counter_required": true,
+      "anchor_ids": [
+        "[C001:L1|exploratory_hypothesis]"
+      ],
+      "gap_anchor_ids": [
+        "no_claim_attachable_fulltext"
+      ],
+      "salvage_reason": "preserve lecture viability without empirical overreach",
+      "blocked_escalations": [
+        "no_direct_attach_point",
+        "no_direct_attach_point",
+        "no_direct_attach_point"
+      ],
+      "final_publishability_hint": "internal_safe"
+    },
+    {
+      "claim_id": "C002",
+      "original_claim_text": "ECM과의 접촉면 및 부착 신호 감소는 노화 관련 미세환경 변화의 한 축으로 해석될 수 있다.",
+      "original_ceiling": "L4",
+      "evidence_profile_summary": {
+        "active_evidence_count": 0,
+        "counter_evidence_count": 1
+      },
+      "retrieval_gaps": [
+        "no_claim_attachable_fulltext",
+        "no_direct_human_evidence"
+      ],
+      "prohibited_overreach_hits": [],
+      "salvage_attempt_order": [
+        "direct_claim_line",
+        "conservative_claim_line",
+        "mechanistic_implication_line",
+        "exploratory_hypothesis_line",
+        "open_question_line",
+        "drop"
+      ],
+      "selected_sentence_type": "exploratory_hypothesis_line",
+      "selected_wording_band": "가설을 제기할 수 있다",
+      "limitation_required": true,
+      "counter_required": true,
+      "anchor_ids": [
+        "[C002:L1|exploratory_hypothesis]"
+      ],
+      "gap_anchor_ids": [
+        "no_claim_attachable_fulltext"
+      ],
+      "salvage_reason": "preserve lecture viability without empirical overreach",
+      "blocked_escalations": [
+        "no_direct_attach_point",
+        "no_direct_attach_point",
+        "no_direct_attach_point"
+      ],
+      "final_publishability_hint": "internal_safe"
+    },
+    {
+      "claim_id": "C003",
+      "original_claim_text": "세포의 ECM 접촉면을 넓히는 전략은 항노화 치료의 가설적 방향으로 제안될 수 있다.",
+      "original_ceiling": "L5",
+      "evidence_profile_summary": {
+        "active_evidence_count": 0,
+        "counter_evidence_count": 1
+      },
+      "retrieval_gaps": [
+        "no_claim_attachable_fulltext",
+        "no_direct_human_evidence"
+      ],
+      "prohibited_overreach_hits": [],
+      "salvage_attempt_order": [
+        "direct_claim_line",
+        "conservative_claim_line",
+        "mechanistic_implication_line",
+        "exploratory_hypothesis_line",
+        "open_question_line",
+        "drop"
+      ],
+      "selected_sentence_type": "exploratory_hypothesis_line",
+      "selected_wording_band": "가설을 제기할 수 있다",
+      "limitation_required": true,
+      "counter_required": true,
+      "anchor_ids": [
+        "[C003:L1|exploratory_hypothesis]"
+      ],
+      "gap_anchor_ids": [
+        "no_claim_attachable_fulltext"
+      ],
+      "salvage_reason": "preserve lecture viability without empirical overreach",
+      "blocked_escalations": [
+        "no_direct_attach_point",
+        "no_direct_attach_point",
+        "no_direct_attach_point"
+      ],
+      "final_publishability_hint": "internal_safe"
+    }
+  ]
+}

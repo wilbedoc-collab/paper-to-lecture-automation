@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-04-18T16:52:59.419906+00:00",
+  "release_modes": [
+    "conservative_release",
+    "speculative_internal_release",
+    "speculative_public_release_blocked_by_default"
+  ],
+  "default_mode": "speculative_public_release_blocked_by_default",
+  "speculative_watermark_required": true,
+  "status": "PASS"
+}

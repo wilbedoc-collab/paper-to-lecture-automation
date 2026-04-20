@@ -1,0 +1,56 @@
+{
+  "main_thesis": "Micronized matrix may outperform sheet-type matrix under selected regenerative conditions",
+  "thesis_type": "comparison_thesis",
+  "queries_core": [
+    {
+      "rank": 1,
+      "query": "micronized matrix versus sheet matrix host integration",
+      "priority_reason": "direct thesis match"
+    },
+    {
+      "rank": 2,
+      "query": "powdered ADM versus sheet ADM wound healing comparison",
+      "priority_reason": "strong search specificity"
+    }
+  ],
+  "queries_mechanism": [
+    {
+      "rank": 1,
+      "query": "micronized ECM cell infiltration remodeling",
+      "priority_reason": "high mechanistic yield"
+    }
+  ],
+  "queries_counter": [
+    {
+      "rank": 1,
+      "query": "particulate matrix fibrosis inflammation adverse remodeling",
+      "priority_reason": "counter-hypothesis coverage"
+    }
+  ],
+  "queries_proxy": [
+    {
+      "rank": 1,
+      "query": "ECM degradation fragments signaling repair recruitment",
+      "priority_reason": "proxy evidence value"
+    }
+  ],
+  "queries_trend": [
+    {
+      "rank": 1,
+      "query": "flowable matrix regenerative trend",
+      "priority_reason": "recent framing"
+    }
+  ],
+  "queries_creative_bridge": [
+    {
+      "rank": 1,
+      "query": "matrisome-driven regenerative microenvironment comparison",
+      "priority_reason": "creative plausible bridge"
+    }
+  ],
+  "metadata": {
+    "generator": "macminibot",
+    "style": "hybrid",
+    "domain": "regenerative medicine"
+  }
+}

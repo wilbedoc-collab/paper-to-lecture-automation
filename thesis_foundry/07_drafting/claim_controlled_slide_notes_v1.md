@@ -1,0 +1,2 @@
+- thesis_line: 세포의 노화는 세포와 ECM의 접촉 표면적에 의해 결정된다
+- limitation_line: 현재 이 claim은 근거 부족으로 본문에서 제외함 [C001:L1|drop]

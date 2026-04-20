@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "fragment_id": "S001_F01",
+      "fallback_hierarchy": [
+        "limiter_attach",
+        "preserve_term_narrow_scope",
+        "graceful_exit"
+      ],
+      "chosen_fallback_path": "preserve_term_attach_limiter",
+      "logged": true
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F01",
+      "fallback_hierarchy": [
+        "limiter_attach",
+        "preserve_term_narrow_scope",
+        "graceful_exit"
+      ],
+      "chosen_fallback_path": "last_resort_term_relaxation",
+      "logged": true
+    }
+  ]
+}

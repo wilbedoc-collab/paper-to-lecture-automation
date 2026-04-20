@@ -1,0 +1,3 @@
+- Direct periorbital proof is absent in the current set.
+- If proxy inference is used, it must be labeled explicitly as inference, not proof.
+- If full text is unavailable, keep the final wording conservative.

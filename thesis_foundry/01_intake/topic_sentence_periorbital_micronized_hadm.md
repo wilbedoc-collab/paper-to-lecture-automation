@@ -1,0 +1,1 @@
+Micronized hADM for periorbital regeneration: can particulate/micronized format offer practical regenerative advantages over sheet-type hADM in thin periorbital tissue contexts?

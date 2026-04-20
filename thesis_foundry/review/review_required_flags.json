@@ -1,0 +1,4 @@
+{
+  "require_human_on_release": false,
+  "require_human_on_reject": true
+}

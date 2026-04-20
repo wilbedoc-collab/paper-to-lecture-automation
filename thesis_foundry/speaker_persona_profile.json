@@ -1,0 +1,69 @@
+{
+  "speaker_domain": "피부과 임상 + 재생의학 해석",
+  "preferred_tone": [
+    "단정적",
+    "선도자형",
+    "기전 중심",
+    "임상 번역형"
+  ],
+  "rhetorical_devices": [
+    "선언형 문장",
+    "재정의",
+    "대비 축 전환",
+    "전략적 비유",
+    "스케일 업"
+  ],
+  "favorite_contrast_patterns": [
+    "성분 vs 구조",
+    "filler vs regenerative material",
+    "공간 점유 vs 정보 전달",
+    "구조적 교정 vs 기능적 재생",
+    "단순 boost vs 진짜 재생"
+  ],
+  "signature_moves": [
+    "강한 선언으로 시작",
+    "기존 정의를 부수는 '단순한 ~가 아니다'형 재정의",
+    "즉/반면/결국으로 논리 압축",
+    "기전 설명으로 회수",
+    "임상적 의미로 번역",
+    "작은 사실을 큰 프레임으로 올리기"
+  ],
+  "metaphor_policy": {
+    "use": "strategic_only",
+    "purpose": "개념 압축",
+    "frequency": "low",
+    "rule": "비유 후 반드시 과학적 설명으로 복귀"
+  },
+  "forbidden_flattening_patterns": [
+    "과도한 중립 설명",
+    "가능성 표현의 연속 반복",
+    "힘 빠진 교과서 문장",
+    "검토문 톤",
+    "균형만 잡다가 thesis가 죽는 문장"
+  ],
+  "signature_expression_style": [
+    "단순한 ~가 아니다",
+    "결국 중요한 것은",
+    "즉",
+    "반면",
+    "이런 의미에서"
+  ],
+  "speaker_posture": [
+    "동료 전문의 설득",
+    "새로운 기준 제시",
+    "기준 강화자",
+    "패러다임 제안",
+    "early adopter 해석자"
+  ],
+  "audience_posture": [
+    "동료 전문의에게 낯선 개념을 임상적으로 번역해 설득",
+    "새로운 재생 기준을 제시하되 임상 판단 언어로 회수",
+    "제품 설명보다 해석 체계와 평가축을 재배치"
+  ],
+  "clinical_vs_theoretical_balance": "이론은 독립적으로 끝내지 말고 반드시 임상 판단 언어로 번역",
+  "sentence_rhythm": {
+    "core_pattern": "강한 선언 → 개념 해설 → 대비 → 임상적 함의",
+    "preferred_short_punch": true,
+    "avoid": "장문 연속 설명체"
+  }
+}

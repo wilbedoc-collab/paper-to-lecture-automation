@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-04-18T16:52:59.397901+00:00",
+  "hypothesis_mode_enabled": true,
+  "salvaged_claim_count": 3,
+  "dropped_claim_count": 0,
+  "hypothesis_overreach_count": 0,
+  "open_question_coverage": 0,
+  "sentence_type_mismatch_count": 0,
+  "gap_anchor_validation_fail_count": 0,
+  "prohibited_overreach_block_count": 0,
+  "mvb_pass": true,
+  "therapeutic_hypothesis_safety_pass": true,
+  "status": "PASS"
+}

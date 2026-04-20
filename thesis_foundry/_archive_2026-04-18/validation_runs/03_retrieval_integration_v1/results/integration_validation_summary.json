@@ -1,0 +1,16 @@
+{
+  "integration_target": "integrate_patched_scorer_into_retrieval_bridge_v4_wrapper_v1_1",
+  "entrypoint_used": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/retrieval_bridge_v4.py",
+  "smoke_status": "PASS",
+  "boundary_status": "PASS",
+  "decision_accuracy": 1.0,
+  "false_promote_count": 0,
+  "false_reject_count": 0,
+  "borderline_mishandled_count": 0,
+  "handoff_precision": 1.0,
+  "overall_assessment": "PASS",
+  "safe_to_promote_to_mainline": true,
+  "rollback_performed": false,
+  "rollback_source_path": "",
+  "recommended_next_step": "continue with integrated retrieval path"
+}

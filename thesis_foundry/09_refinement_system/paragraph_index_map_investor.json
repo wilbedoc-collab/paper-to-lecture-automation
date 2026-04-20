@@ -1,0 +1,13 @@
+{
+  "branch": "investor",
+  "items": [
+    {
+      "paragraph_id": "P001",
+      "sentence_ids": [
+        "S003",
+        "S004"
+      ],
+      "patch_type": "replace"
+    }
+  ]
+}

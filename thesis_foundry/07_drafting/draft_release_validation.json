@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-04-18T14:15:41.639677+00:00",
+  "artifacts": [
+    "lecture",
+    "briefing",
+    "slide_notes",
+    "exec_memo",
+    "academic_summary"
+  ],
+  "anchor_integrity": "PASS",
+  "claim_sentence_alignment": "PASS",
+  "limitation_coverage": "PASS",
+  "drift": "PASS",
+  "overreach": "PASS",
+  "status": "PASS"
+}

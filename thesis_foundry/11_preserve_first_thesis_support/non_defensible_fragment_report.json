@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "fragment_id": "S001_F01",
+      "preserve_attempt_count": 2,
+      "lattice_attempted": true,
+      "blocking_lattice_type": "comparison_lattice",
+      "fail_fast_triggered": true,
+      "graceful_exit_action": "hypothesis_relabel",
+      "reason": "comparison_lattice_missing_after_repeat"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F01",
+      "preserve_attempt_count": 1,
+      "lattice_attempted": true,
+      "blocking_lattice_type": "evidence_lattice",
+      "fail_fast_triggered": false,
+      "graceful_exit_action": null,
+      "reason": null
+    }
+  ]
+}

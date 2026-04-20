@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "fragment_id": "S001_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.660325Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S002",
+      "fragment_id": "S002_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "not_required",
+      "paywall_detected": false,
+      "handoff_triggered": false,
+      "handoff_result": null,
+      "generated_at": "2026-04-19T08:04:44.660524Z",
+      "route_stage": "oa_sufficient"
+    },
+    {
+      "sentence_id": "S003",
+      "fragment_id": "S003_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.660622Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.660765Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F02",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.660894Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S005",
+      "fragment_id": "S005_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.661028Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S006",
+      "fragment_id": "S006_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.661184Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S007",
+      "fragment_id": "S007_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.661320Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S008",
+      "fragment_id": "S008_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "not_required",
+      "paywall_detected": false,
+      "handoff_triggered": false,
+      "handoff_result": null,
+      "generated_at": "2026-04-19T08:04:44.661464Z",
+      "route_stage": "oa_sufficient"
+    },
+    {
+      "sentence_id": "S009",
+      "fragment_id": "S009_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.661561Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S010",
+      "fragment_id": "S010_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.661703Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S011",
+      "fragment_id": "S011_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.661868Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S012",
+      "fragment_id": "S012_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.662010Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S013",
+      "fragment_id": "S013_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.662149Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S014",
+      "fragment_id": "S014_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.662288Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S015",
+      "fragment_id": "S015_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.662428Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S015",
+      "fragment_id": "S015_F02",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "handoff_required",
+      "paywall_detected": true,
+      "handoff_triggered": true,
+      "handoff_result": "OpenJarvis_Yonsei_Pipeline_pending",
+      "generated_at": "2026-04-19T08:04:44.662562Z",
+      "route_stage": "handoff_sent"
+    },
+    {
+      "sentence_id": "S016",
+      "fragment_id": "S016_F01",
+      "source_id": "SRC_PLACEHOLDER",
+      "acquisition_route_attempted": [
+        "PubMed",
+        "PMC",
+        "OA"
+      ],
+      "acquisition_status": "not_required",
+      "paywall_detected": false,
+      "handoff_triggered": false,
+      "handoff_result": null,
+      "generated_at": "2026-04-19T08:04:44.662731Z",
+      "route_stage": "oa_sufficient"
+    }
+  ]
+}

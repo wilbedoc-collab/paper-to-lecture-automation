@@ -1,0 +1,14 @@
+{
+  "S001": {"domain_group": "group_1_existing_ECM_aging", "source_type": "review", "verified": true},
+  "S002": {"domain_group": "group_1_existing_ECM_aging", "source_type": "cell", "verified": true},
+  "S003": {"domain_group": "group_1_existing_ECM_aging", "source_type": "mechanistic", "verified": true},
+  "S004": {"domain_group": "group_1_existing_ECM_aging", "source_type": "in_vivo", "verified": true},
+  "S005": {"domain_group": "group_1_existing_ECM_aging", "source_type": "hypothesis", "verified": true},
+  "S006": {"domain_group": "group_1_existing_ECM_aging", "source_type": "mechanistic", "verified": true},
+  "S101": {"domain_group": "group_2_cross_domain_biomedical", "source_type": "review", "verified": true},
+  "S102": {"domain_group": "group_2_cross_domain_biomedical", "source_type": "cell", "verified": true},
+  "S103": {"domain_group": "group_2_cross_domain_biomedical", "source_type": "mechanistic", "verified": true},
+  "S104": {"domain_group": "group_2_cross_domain_biomedical", "source_type": "in_vivo", "verified": true},
+  "S105": {"domain_group": "group_2_cross_domain_biomedical", "source_type": "hypothesis", "verified": true},
+  "S106": {"domain_group": "group_2_cross_domain_biomedical", "source_type": "mechanistic", "verified": true}
+}

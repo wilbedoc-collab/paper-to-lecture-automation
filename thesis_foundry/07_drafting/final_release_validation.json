@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "empirical_masquerade": 0,
+  "unsupported_leak": 0,
+  "counter_omission": 0,
+  "limitation_omission": 0,
+  "release_mode": "speculative_internal_release"
+}

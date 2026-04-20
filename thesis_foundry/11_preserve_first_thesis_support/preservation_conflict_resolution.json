@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "fragment_id": "S001_F01",
+      "protected_term": "가장",
+      "conflict_type": "ranking_term_conflict",
+      "preservation_priority": "meaning_axis",
+      "downgrade_pressure": "high",
+      "chosen_resolution": "preserve_term_attach_limiter",
+      "reason": "ranking strength reduced by limiter"
+    },
+    {
+      "sentence_id": "S004",
+      "fragment_id": "S004_F01",
+      "protected_term": "모든",
+      "conflict_type": "universality_term_conflict",
+      "preservation_priority": "contrast_structure",
+      "downgrade_pressure": "high",
+      "chosen_resolution": "last_resort_term_relaxation",
+      "reason": "universality caused unsupported totalization"
+    }
+  ]
+}

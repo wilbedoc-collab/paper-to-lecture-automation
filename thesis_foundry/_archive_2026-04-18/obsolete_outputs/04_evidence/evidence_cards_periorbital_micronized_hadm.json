@@ -1,0 +1,17 @@
+[
+  {
+    "evidence_id": "peri_hadm_001",
+    "source_basis": "abstract_fallback",
+    "paper_id": "pmid_19171377",
+    "pmid": "19171377",
+    "title": "Expansion and delivery of human fibroblasts on micronized acellular dermal matrix for skin regeneration.",
+    "evidence_role": "direct_support",
+    "claim_text": "Micronized acellular dermal matrix may support cell attachment and delivery relevant to regenerative use.",
+    "short_finding": "Micronized ADM supported fibroblast expansion/delivery in a skin regeneration context.",
+    "source_scope": "preclinical",
+    "directness": "indirect_for_periorbital",
+    "confidence": "moderate",
+    "note": "Periorbital indication not directly tested; reused as narrow abstract-based support.",
+    "topic_focus": "periorbital_regeneration_micronized_hadm"
+  }
+]

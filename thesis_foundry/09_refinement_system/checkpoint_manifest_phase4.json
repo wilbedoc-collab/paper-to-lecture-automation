@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "source": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/08_sentence_deepening/sentence_index_map.json",
+      "checkpoint": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/sentence_index_map_checkpoint_pre_phase4.json",
+      "hash": "beb691765b7f7293da53efb7212084dbc6ba0a77d3fa5e30f81890defd91d7ba"
+    },
+    {
+      "source": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/06_claim_control/claim_map.json",
+      "checkpoint": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/claim_map_checkpoint_pre_phase4.json",
+      "hash": "ce3bab9c23243178c789e0fd0d2a6a0d7c0e367b732c743674acbe917e40ecfe"
+    },
+    {
+      "source": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/08_sentence_deepening/bibliography_manifest.json",
+      "checkpoint": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/bibliography_manifest_checkpoint_pre_phase4.json",
+      "hash": "faf45e3fd5d5cbba99191fa03e1d561cc130ab445ac429c88c325be510022e55"
+    },
+    {
+      "source": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/sentence_priority_queue.json",
+      "checkpoint": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/sentence_priority_queue_checkpoint_pre_phase4.json",
+      "hash": "6df79b8fb8479f0027eaaf059b0e46c74781af053f82a75fe63df8ef60e85a9b"
+    },
+    {
+      "source": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/sentence_priority_queue_status.json",
+      "checkpoint": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/09_refinement_system/sentence_priority_queue_status_checkpoint_pre_phase4.json",
+      "hash": "d05c9eda0eddd68779a2abf78a0793bbac0d3669ffe57ab0f0e7c2c8fe662e9c"
+    }
+  ],
+  "state_hash": "1173d53593d49845e02f5db3add218b8974970cb9f1098c703ae648b5b9f316f"
+}

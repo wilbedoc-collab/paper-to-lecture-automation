@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PLA topic intake spec v1.3 final",
+  "type": "object",
+  "required": [
+    "topic_id",
+    "source_input",
+    "safety_status",
+    "input_mode",
+    "legacy_input_mode",
+    "project_track",
+    "normalized_topic",
+    "route_hint",
+    "legacy_route_hint",
+    "confidence",
+    "warnings",
+    "preprocessing_used",
+    "preprocessing_source",
+    "preprocessing_artifact_path",
+    "generated_at"
+  ],
+  "properties": {
+    "topic_id": {"type": "string"},
+    "source_input": {"type": "string"},
+    "safety_status": {"enum": ["safe", "blocked_unsafe"]},
+    "input_mode": {"enum": ["exploratory", "evaluative_thesis", "advocacy_thesis"]},
+    "legacy_input_mode": {"enum": ["exploratory_topic", "thesis_like_topic"]},
+    "project_track": {"type": "string"},
+    "normalized_topic": {
+      "type": "object",
+      "required": ["ko", "en"],
+      "properties": {
+        "ko": {"type": "string"},
+        "en": {"type": "string"}
+      }
+    },
+    "route_hint": {"enum": ["exploration_mapper", "thesis_foundry"]},
+    "legacy_route_hint": {"enum": ["exploration_mapper", "thesis_foundry"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "preprocessing_used": {"type": "boolean"},
+    "preprocessing_source": {"type": "string"},
+    "preprocessing_artifact_path": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "primary_retrieval_target": {"enum": ["testable_thesis", "conservative_thesis"]},
+    "initial_claim_strength_ceiling": {"enum": ["L3", "L4", "L5"]},
+    "required_evidence_to_escalate": {
+      "type": "array",
+      "items": {"enum": ["in_vivo_validation", "human_clinical_trial", "direct_causal_mechanism"]}
+    },
+    "target_bucket": {"enum": ["core", "mechanism", "proxy"]}
+  }
+}

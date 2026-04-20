@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "sentence_id": "S003",
+      "judge": {
+        "score": 0.8,
+        "reason_code": "RHETORICAL_BREAK",
+        "violation_axis": "ending"
+      }
+    },
+    {
+      "sentence_id": "S004",
+      "judge": {
+        "score": 0.8,
+        "reason_code": "RHETORICAL_BREAK",
+        "violation_axis": "ending"
+      }
+    }
+  ]
+}

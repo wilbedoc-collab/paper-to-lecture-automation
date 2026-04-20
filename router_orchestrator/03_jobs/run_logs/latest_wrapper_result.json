@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "engine_name": "exploration_mapper_wrapper",
+  "job_id": "demo_job",
+  "subjob_id": "subjob_01",
+  "status": "succeeded",
+  "summary": "Exploration summary generated successfully.",
+  "produced_artifacts": [
+    "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_01/outputs/exploration_summary.md",
+    "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_01/outputs/candidate_seed_claims.json"
+  ],
+  "artifact_manifest_path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_01/artifacts/manifest.json",
+  "stdout_log_path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_01/logs/stdout.log",
+  "stderr_log_path": null,
+  "error_code": null,
+  "error_message": null
+}

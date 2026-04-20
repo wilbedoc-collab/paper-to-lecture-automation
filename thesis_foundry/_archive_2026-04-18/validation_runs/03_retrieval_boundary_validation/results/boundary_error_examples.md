@@ -1,0 +1,8 @@
+- case_id: BP001 | expected vs observed: reject vs promote | error_type: false_promote | why: title weak but promoted
+- case_id: IB001 | expected vs observed: borderline vs promote | error_type: borderline_mishandled | why: boundary handling quality risk
+- case_id: IB002 | expected vs observed: borderline vs promote | error_type: borderline_mishandled | why: boundary handling quality risk
+- case_id: IB003 | expected vs observed: borderline vs promote | error_type: borderline_mishandled | why: guardrail missing
+- case_id: FF001 | expected vs observed: borderline vs promote | error_type: borderline_mishandled | why: boundary handling quality risk
+- case_id: FF002 | expected vs observed: borderline vs promote | error_type: borderline_mishandled | why: mismatch guardrail missing
+- case_id: FF003 | expected vs observed: borderline vs reject | error_type: borderline_mishandled | why: boundary handling quality risk
+- case_id: AX001 | expected vs observed: borderline vs reject | error_type: borderline_mishandled | why: boundary handling quality risk

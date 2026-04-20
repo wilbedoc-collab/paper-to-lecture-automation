@@ -1,0 +1,53 @@
+{
+  "status": "completed",
+  "task": "writer-first original lecture draft",
+  "output_path": "thesis_foundry/15_writer_first_original_draft/goose_writer_first_original_lecture.md",
+  "style_references_read": [
+    "/Users/ahnbot/workspace/javis/Re2O brain_md/리투오초록들byAhn/안와주위항노화 최종본.md",
+    "/Users/ahnbot/workspace/javis/Re2O brain_md/리투오초록들byAhn/분말형 비세포성 세포외 기질 정리.md"
+  ],
+  "inputs_read": [
+    "thesis_foundry/01_intake/topic_spec.json",
+    "thesis_foundry/03_retrieval/claim_retrieval_summary.json",
+    "thesis_foundry/04_evidence/evidence_cards.json"
+  ],
+  "evidence_seed_use": {
+    "topic_spec_used": true,
+    "claim_retrieval_summary_used": true,
+    "evidence_cards_used": true,
+    "notes": [
+      "claim_retrieval_summary indicated exploratory/theoretical framing, mechanistic support, thin counterbalance, and lack of direct human evidence.",
+      "evidence_cards.json mostly contained placeholder metadata rather than extractable findings.",
+      "artifact paths for SRC001 and SRC003 were missing; SRC002 and SRC004 existed as PDFs but usable text was not readily extractable in this environment."
+    ]
+  },
+  "self_evaluation": {
+    "format_fit": "high",
+    "is_lecture_not_review": true,
+    "estimated_15min_fit": "moderate_to_high",
+    "voice_similarity_to_reference": "moderate",
+    "evidence_density": "moderate_low",
+    "strengths": [
+      "발표문 어조로 처음부터 끝까지 구성함",
+      "참고 문체의 재생 중심 서술, 선언형 전개, 임상 번역형 설명을 반영함",
+      "직접 임상 근거 부족을 숨기지 않고 제한점으로 명시함",
+      "세포-ECM 접촉면이라는 추상 명제를 임상 번역 가능한 프레임으로 풀어냄"
+    ],
+    "weaknesses": [
+      "실제 evidence_cards 내용이 비어 있어 구체 논문 데이터 인용은 제한적임",
+      "주제가 탐색적 명제라 참고 원고보다 이론적 밀도가 높고 실증 밀도는 낮음",
+      "반론 파트는 넣었지만 counter evidence 자체는 충분히 풍부하지 않음"
+    ],
+    "comparison_to_reference_texts": {
+      "similarities": [
+        "정의 제시 후 기전과 임상 의미를 연결하는 구조",
+        "필러/재생 치료를 구분하는 사고방식",
+        "ECM을 단순 성분이 아닌 정보와 scaffold로 설명하는 어법"
+      ],
+      "differences": [
+        "참고 문헌들은 제품 및 시술 맥락이 강하지만 이번 초안은 가설 중심 강의라 추상도가 더 높음",
+        "직접 제품명, 도표, 증례 중심 전개 대신 개념적 프레임과 임상 해석을 중심으로 구성함"
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-04-18T16:52:59.419439+00:00",
+  "surface_rules": [
+    {
+      "thesis_id": "T001",
+      "allowed_surface": "micronized hADM은 sheet형 hADM에서 나타나는 모든 재생기전을 접촉면을 폭발적으로 증가시키는 방법으로 극대화한다는 설계상 특정 기전을 증폭시킬 가능성을 생각해볼 수 있다.",
+      "claim_type": "product_extrapolation_line"
+    }
+  ],
+  "forbidden_surface_forms_when_direct_evidence_absent": [
+    "입증되었다",
+    "확실하다",
+    "임상적으로 효과가 있다",
+    "항노화가 된다",
+    "회춘시킨다",
+    "sheet형보다 우월하다",
+    "인체에서 증명되었다"
+  ]
+}

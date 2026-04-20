@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "no_deadlock_on_non_defensible_fragment": true,
+    "patch_word_budget_respected": true,
+    "lattice_completion_score_present": true,
+    "preservation_conflict_resolved": true,
+    "strong_thesis_detector_ran": true
+  }
+}

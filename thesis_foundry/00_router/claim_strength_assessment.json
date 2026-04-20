@@ -1,0 +1,24 @@
+{
+  "claim_strength_level": "hypothesis_level",
+  "supporting_basis": [
+    "bridge-level support present",
+    "proxy biology support present"
+  ],
+  "limiting_basis": [
+    "direct head-to-head comparison absent"
+  ],
+  "structural_gaps": [
+    "head_to_head_absence"
+  ],
+  "allowed_conclusion_scope": [
+    "format-dependent difference hypothesis",
+    "distinct interaction profile possibility",
+    "regeneration discussion at bridge level"
+  ],
+  "disallowed_conclusion_scope": [
+    "direct superiority claim",
+    "direct anti-aging efficacy claim",
+    "evidence favors A over B"
+  ],
+  "draft_mode": "hypothetical_domain"
+}

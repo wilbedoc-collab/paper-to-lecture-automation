@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-04-18T16:52:59.419312+00:00",
+  "track": "speculative_thesis",
+  "items": [
+    {
+      "thesis_id": "T001",
+      "raw_text": "micronized hADM은 sheet형 hADM에서 나타나는 모든 재생기전을 접촉면을 폭발적으로 증가시키는 방법으로 극대화한다",
+      "claim_type": "product_extrapolation_line",
+      "epistemic_status": "conjectural",
+      "release_policy_hint": "speculative_internal_release"
+    }
+  ]
+}

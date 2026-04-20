@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-04-19T15:53:31.385162+00:00",
+  "status": "PASS",
+  "no_fabricated_citation_or_numeric_claim": true,
+  "citation_placeholders_logged_when_needed": true,
+  "fabricated_hits": [],
+  "required_placeholder_sentence_ids": [
+    "S003",
+    "S006",
+    "S010",
+    "S012",
+    "S018",
+    "S021"
+  ],
+  "logged_placeholder_sentence_ids": [
+    "S003",
+    "S006",
+    "S010",
+    "S012",
+    "S018",
+    "S021"
+  ],
+  "missing_placeholder_sentence_ids": []
+}

@@ -1,0 +1,72 @@
+{
+  "topic_id": "unknown_topic",
+  "generated_at": "2026-04-18T14:53:15.342474+00:00",
+  "handoff_version": "v1.1",
+  "total_selected_sources": 4,
+  "sources": [
+    {
+      "source_id": "SRC001",
+      "paper_id": "paper_001",
+      "pmid_or_external_id": "SRC001",
+      "title": "SRC001",
+      "local_pdf_path_or_artifact_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_harvest/mock_pdfs/SRC001.pdf",
+      "originating_claim_id": "C001",
+      "role_for_claim": "mechanistic_support",
+      "originating_source_family": "biomedical",
+      "screening_decision": "promote_fulltext",
+      "reason_for_promotion": "screening_pass",
+      "retrieval_guardrail_note": "",
+      "directness_guess": "mechanistic",
+      "direction_guess": "support_likely",
+      "rank_within_claim": 1
+    },
+    {
+      "source_id": "SRC002",
+      "paper_id": "paper_002",
+      "pmid_or_external_id": "SRC002",
+      "title": "SRC002",
+      "local_pdf_path_or_artifact_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_harvest/mock_pdfs/SRC002.pdf",
+      "originating_claim_id": "C001",
+      "role_for_claim": "mechanistic_support",
+      "originating_source_family": "biomaterial",
+      "screening_decision": "promote_fulltext",
+      "reason_for_promotion": "screening_pass",
+      "retrieval_guardrail_note": "",
+      "directness_guess": "mechanistic",
+      "direction_guess": "support_likely",
+      "rank_within_claim": 2
+    },
+    {
+      "source_id": "SRC003",
+      "paper_id": "paper_003",
+      "pmid_or_external_id": "SRC003",
+      "title": "SRC003",
+      "local_pdf_path_or_artifact_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_harvest/mock_pdfs/SRC003.pdf",
+      "originating_claim_id": "C001",
+      "role_for_claim": "mechanistic_support",
+      "originating_source_family": "biomedical",
+      "screening_decision": "promote_fulltext",
+      "reason_for_promotion": "screening_pass",
+      "retrieval_guardrail_note": "",
+      "directness_guess": "mechanistic",
+      "direction_guess": "counter_likely",
+      "rank_within_claim": 3
+    },
+    {
+      "source_id": "SRC004",
+      "paper_id": "paper_004",
+      "pmid_or_external_id": "SRC004",
+      "title": "SRC004",
+      "local_pdf_path_or_artifact_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_harvest/mock_pdfs/SRC004.pdf",
+      "originating_claim_id": "C001",
+      "role_for_claim": "translational_bridge",
+      "originating_source_family": "biomedical",
+      "screening_decision": "promote_fulltext",
+      "reason_for_promotion": "ambiguity_salvage_promotion",
+      "retrieval_guardrail_note": "Abstract too weak but promoted due to high directness guess (potential hidden evidence)",
+      "directness_guess": "translational",
+      "direction_guess": "ambiguous_requires_fulltext",
+      "rank_within_claim": 4
+    }
+  ]
+}

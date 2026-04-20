@@ -1,0 +1,7 @@
+{
+  "source_policy": "pubmed_only",
+  "pubmed_enabled": true,
+  "web_enabled": false,
+  "market_enabled": false,
+  "tier_separation_required": true
+}

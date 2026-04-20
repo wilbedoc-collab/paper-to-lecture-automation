@@ -1,0 +1,74 @@
+[
+  {
+    "id": "thesis_ko_01",
+    "mode_expected": "thesis_mode",
+    "language": "ko",
+    "input": "ECM 재생이 항노화 전략의 핵심 축이라는 논지를 논문 기반으로 방어해줘"
+  },
+  {
+    "id": "thesis_ko_02",
+    "mode_expected": "thesis_mode",
+    "language": "ko",
+    "input": "미세분말 hADM이 단순 볼륨제가 아니라 재생 신호 전달체라는 주장을 강의용 thesis로 정리해줘"
+  },
+  {
+    "id": "thesis_en_01",
+    "mode_expected": "thesis_mode",
+    "language": "en",
+    "input": "Build a thesis arguing that ECM remodeling is a central mechanism in regenerative anti-aging medicine"
+  },
+  {
+    "id": "exploration_ko_01",
+    "mode_expected": "exploration_mode",
+    "language": "ko",
+    "input": "ECM과 longevity 연구 흐름이 최근 어떻게 바뀌는지 먼저 탐색해줘"
+  },
+  {
+    "id": "exploration_ko_02",
+    "mode_expected": "exploration_mode",
+    "language": "ko",
+    "input": "재생의학에서 ECM 기반 접근의 유망한 연구 방향을 넓게 맵핑해줘"
+  },
+  {
+    "id": "exploration_en_01",
+    "mode_expected": "exploration_mode",
+    "language": "en",
+    "input": "Explore emerging narratives connecting extracellular matrix biology and aging science"
+  },
+  {
+    "id": "broad_review_ko_01",
+    "mode_expected": "broad_review_mode",
+    "language": "ko",
+    "input": "ECM 기반 피부 재생의 큰 흐름을 개요형으로 정리해줘"
+  },
+  {
+    "id": "broad_review_en_01",
+    "mode_expected": "broad_review_mode",
+    "language": "en",
+    "input": "Give me a broad overview of ECM-based rejuvenation strategies"
+  },
+  {
+    "id": "mixed_ko_01",
+    "mode_expected": "mixed_mode",
+    "language": "ko",
+    "input": "ECM과 항노화의 미래라는 강의 주제로 먼저 논지 후보를 탐색하고 그중 하나를 thesis로 발전시켜줘"
+  },
+  {
+    "id": "mixed_en_01",
+    "mode_expected": "mixed_mode",
+    "language": "en",
+    "input": "Explore promising narratives connecting ECM and aging, then promote the strongest one into a thesis packet"
+  },
+  {
+    "id": "ambiguous_ko_01",
+    "mode_expected": "exploration_mode",
+    "language": "ko",
+    "input": "ECM이 항노화에서 왜 중요한지 좀 정리해줘"
+  },
+  {
+    "id": "ambiguous_en_01",
+    "mode_expected": "broad_review_mode",
+    "language": "en",
+    "input": "Summarize why ECM matters in aging and regeneration"
+  }
+]

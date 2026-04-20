@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-04-19T16:55:19.383332+00:00",
+  "best_variant": {
+    "variant_id": "E",
+    "name": "free_longform",
+    "path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/candidate_E_free_longform.md",
+    "word_count": 195,
+    "naturalness": 9,
+    "deepening_power": 8,
+    "clinical_translation": 7,
+    "counter_resilience": 6,
+    "total_score": 34
+  },
+  "best_draft_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/best_original_draft_selected.md",
+  "generalized_method": {
+    "core_rule": "writer는 최대한 자유롭게 장문 초안을 여러 variant로 생성하고 최상본을 선별한다",
+    "recommended_variant_order": [
+      "E",
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "selection_axes": [
+      "naturalness",
+      "thesis specificity",
+      "deepening power",
+      "clinical translation",
+      "counter resilience"
+    ],
+    "postprocess_rule": "선정된 원본 뒤에만 논리 확장과 evidence fill을 붙인다"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "topic_id": "노화는-세포와-ecm의-접촉면의-감소로-나타나며-접촉면의-증가는-노화의--caa75e6f5b",
+  "handoff_version": "v1",
+  "generated_at": "2026-04-18T14:53:15.462849+00:00",
+  "source_artifacts": {
+    "topic_spec": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/01_intake/topic_spec.json",
+    "claim_retrieval_summary": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_retrieval/claim_retrieval_summary.json",
+    "parsing_handoff_manifest": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_harvest/parsing_handoff_manifest.json",
+    "evidence_cards": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/04_evidence/evidence_cards.json",
+    "semantic_qc": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/04_evidence/evidence_cards_semantic_quality_report.json"
+  },
+  "claim_units": [
+    {
+      "claim_id": "C001",
+      "claim_text": null,
+      "claim_role": "exploratory",
+      "claim_strength_ceiling": "L4",
+      "original_claim_strength_ceiling": "L4",
+      "mutated_claim_strength_ceiling": "L4",
+      "claim_strength_ceiling_mutation_reason": "",
+      "retrieval_target": "testable_thesis",
+      "handoff_status": "WARN",
+      "active_evidence": [],
+      "supporting_pool": [
+        {
+          "evidence_id": "evidence_001",
+          "retention_reason": "no_direct_attach_point",
+          "approved_short_finding": "SRC001",
+          "approved_source_chunks": [
+            "SRC001"
+          ],
+          "source_id": "SRC001"
+        },
+        {
+          "evidence_id": "evidence_002",
+          "retention_reason": "no_direct_attach_point",
+          "approved_short_finding": "SRC002",
+          "approved_source_chunks": [
+            "SRC002"
+          ],
+          "source_id": "SRC002"
+        },
+        {
+          "evidence_id": "evidence_004",
+          "retention_reason": "no_direct_attach_point",
+          "approved_short_finding": "SRC004",
+          "approved_source_chunks": [
+            "SRC004"
+          ],
+          "source_id": "SRC004"
+        }
+      ],
+      "excluded_evidence": [],
+      "escalation_candidates": [],
+      "escalation_blocked": [
+        {
+          "evidence_id": "evidence_001",
+          "reason": "no_direct_attach_point"
+        },
+        {
+          "evidence_id": "evidence_002",
+          "reason": "no_direct_attach_point"
+        },
+        {
+          "evidence_id": "evidence_004",
+          "reason": "no_direct_attach_point"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "evidence_id": "evidence_003",
+          "evidence_direction": "counter",
+          "evidence_directness": "mechanistic",
+          "semantic_qc_status": "pass_supporting_pool",
+          "attachability_outcome": "attachable_counter_only",
+          "escalation_eligible": false,
+          "escalation_block_reason": "no_direct_attach_point",
+          "approved_short_finding": "SRC003",
+          "approved_source_chunks": [
+            "SRC003"
+          ],
+          "approved_chunk_ids": [
+            "chunk_001"
+          ],
+          "approved_trace_hash": "c43432060a533a99d720bcb1235e766dd93660af",
+          "source_id": "SRC003",
+          "title": "SRC003",
+          "source_family": "biomedical",
+          "retrieval_guardrail_note": ""
+        }
+      ],
+      "limitation_evidence": [],
+      "directness_balance": {
+        "highest_directness_promoted": "proxy"
+      },
+      "evidence_direction_balance": {
+        "support": 2,
+        "counter": 1,
+        "neutral": 1
+      },
+      "source_family_balance": {
+        "biomedical": 3,
+        "biomaterial": 1
+      },
+      "guardrail_note": "biomaterial evidence does not upgrade clinical efficacy directly",
+      "handoff_warnings": [],
+      "trace_summary": {
+        "promoted_fulltext_count": 4,
+        "parsed_source_count": 4,
+        "evidence_card_count": 4,
+        "semantic_pass_count": 0,
+        "salvage_count": 0,
+        "weak_abstract_linked_count": 0,
+        "hidden_evidence_linked_count": 1,
+        "proxy_only_count": 0
+      }
+    }
+  ],
+  "global_warnings": [],
+  "downstream_ready": true,
+  "incomplete": false,
+  "blocked_reasons": []
+}

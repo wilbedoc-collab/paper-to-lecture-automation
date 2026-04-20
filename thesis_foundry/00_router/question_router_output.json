@@ -1,0 +1,22 @@
+{
+  "normalized_question": "micronized matrix가 sheet형 matrix보다 재생이나 항노화에 더 유리할 수 있다",
+  "primary_question_type": "comparison_thesis",
+  "secondary_question_type": "mechanistic_thesis",
+  "tertiary_tags": [
+    "comparison",
+    "format_difference",
+    "anti-aging",
+    "regeneration"
+  ],
+  "core_target": "comparison",
+  "comparator_A": "micronized / particulate / powdered matrix",
+  "comparator_B": "sheet-type matrix",
+  "primary_domain": "regeneration",
+  "secondary_domain": "anti-aging",
+  "claim_focus": "comparison",
+  "risk_flags": [
+    "superiority_risk",
+    "proxy_drift_risk",
+    "anti_aging_extension_risk"
+  ]
+}

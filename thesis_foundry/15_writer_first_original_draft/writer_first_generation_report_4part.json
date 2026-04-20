@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-04-19T16:34:27.316128+00:00",
+  "status": "PASS",
+  "shared_spec_path": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/15_writer_first_original_draft/shared_4part_writer_spec.json",
+  "thesis_text": "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다",
+  "thesis_type": "interface_mechanism_claim",
+  "word_count": 539,
+  "part_count": 4,
+  "mode": "shared_4part_writer"
+}

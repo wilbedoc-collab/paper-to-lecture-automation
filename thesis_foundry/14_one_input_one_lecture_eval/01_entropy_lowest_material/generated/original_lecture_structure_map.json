@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-04-19T15:23:30.109440+00:00",
+  "generation_mode": "section_by_section_only",
+  "adaptive_structure_used": false,
+  "canonical_chunk_ids": [
+    "opening",
+    "concept_framing",
+    "thesis_declaration",
+    "mechanism_theory",
+    "evidence_comparison",
+    "counter_reversal",
+    "conclusion"
+  ],
+  "target_runtime": "local_macminibot",
+  "local_output_token_cap_range": {
+    "max": 250
+  },
+  "section_adequacy_min": 220,
+  "topic_text": "decellularized ECM은 인체에 적용가능한 가장 엔트로피가 낮은 물질이다",
+  "speaker_persona_profile": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/speaker_persona_profile.json",
+  "source_inputs": {
+    "topic": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/01_intake/topic_spec.json",
+    "retrieval_summary": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_retrieval/claim_retrieval_summary.json",
+    "evidence_cards": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/04_evidence/evidence_cards.json",
+    "firstpass_reference": "/Users/ahnbot/.openclaw/workspace/thesis_foundry/07_drafting/macminibot_firstpass_lecture_v1.md"
+  },
+  "evidence_card_count": 4,
+  "retrieval_summary_present": true,
+  "sections": [
+    {
+      "chunk_id": "opening",
+      "order": 1,
+      "purpose": "아이스브레이킹, 문제제기, 청중 환기",
+      "required_equivalent": "opening",
+      "target_token_cap": 230,
+      "source_requirements": [
+        "topic",
+        "firstpass_reference"
+      ]
+    },
+    {
+      "chunk_id": "concept_framing",
+      "order": 2,
+      "purpose": "핵심 개념 정의 및 프레임 설정",
+      "required_equivalent": "body",
+      "target_token_cap": 235,
+      "source_requirements": [
+        "topic",
+        "retrieval_summary"
+      ]
+    },
+    {
+      "chunk_id": "thesis_declaration",
+      "order": 3,
+      "purpose": "핵심 주장과 오늘의 강의 논지 선언",
+      "required_equivalent": "thesis",
+      "target_token_cap": 225,
+      "source_requirements": [
+        "topic",
+        "firstpass_reference"
+      ]
+    },
+    {
+      "chunk_id": "mechanism_theory",
+      "order": 4,
+      "purpose": "기전 및 이론적 배경 전개",
+      "required_equivalent": "body",
+      "target_token_cap": 245,
+      "source_requirements": [
+        "retrieval_summary",
+        "evidence_cards"
+      ]
+    },
+    {
+      "chunk_id": "evidence_comparison",
+      "order": 5,
+      "purpose": "근거 및 비교 축 정리",
+      "required_equivalent": "body",
+      "target_token_cap": 245,
+      "source_requirements": [
+        "retrieval_summary",
+        "evidence_cards"
+      ]
+    },
+    {
+      "chunk_id": "counter_reversal",
+      "order": 6,
+      "purpose": "반론 제시 및 역전 논리",
+      "required_equivalent": "counter",
+      "target_token_cap": 230,
+      "source_requirements": [
+        "retrieval_summary",
+        "evidence_cards"
+      ]
+    },
+    {
+      "chunk_id": "conclusion",
+      "order": 7,
+      "purpose": "정리, 임상적 함의, 마무리",
+      "required_equivalent": "conclusion",
+      "target_token_cap": 225,
+      "source_requirements": [
+        "topic",
+        "firstpass_reference"
+      ]
+    }
+  ]
+}

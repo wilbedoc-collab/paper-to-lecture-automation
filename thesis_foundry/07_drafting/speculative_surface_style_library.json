@@ -1,0 +1,53 @@
+{
+  "generated_for": "PLA_Speculative_Thesis_Wording_Rendering_Refinement_v1",
+  "styles": [
+    {
+      "sentence_type": "philosophical_bridge_line",
+      "allowed_openers": ["이 주제를 조금 더 높은 수준에서 바라보면", "조금 더 큰 틀에서 보면"],
+      "preferred_verbs": ["프레임으로 볼 수 있다", "관점에서 이해해볼 수 있다", "수준에서 연결해볼 수 있다"],
+      "banned_phrases": ["입증되었다", "확실하다", "임상적으로 효과가 있다"],
+      "cadence_pattern": "broad_to_focused",
+      "section_affinity": ["opening frame", "philosophical bridge"]
+    },
+    {
+      "sentence_type": "conceptual_frame_line",
+      "allowed_openers": ["이 문제를 바라보는 한 가지 관점은", "이 현상을 해석하는 하나의 틀은"],
+      "preferred_verbs": ["이해할 수 있다", "해석하는 틀로 볼 수 있다"],
+      "banned_phrases": ["증명한다", "결정적이다"],
+      "cadence_pattern": "frame_first",
+      "section_affinity": ["opening frame", "conceptual build-up"]
+    },
+    {
+      "sentence_type": "systems_interpretation_line",
+      "allowed_openers": ["노화를 조금 더 시스템적으로 읽어보면", "조직 수준에서 보면"],
+      "preferred_verbs": ["시스템적 붕괴로 읽을 수 있다", "연결성 변화로 해석할 수 있다"],
+      "banned_phrases": ["유일한 정의다", "확실하다"],
+      "cadence_pattern": "systemic_bridge",
+      "section_affinity": ["conceptual build-up", "mechanistic bridge"]
+    },
+    {
+      "sentence_type": "mechanistic_hypothesis_line",
+      "allowed_openers": ["적어도 기전적으로는", "이 현상은"],
+      "preferred_verbs": ["기전 가설로 설명해볼 수 있다", "가능성을 떠올리게 한다"],
+      "banned_phrases": ["입증되었다", "임상적으로 효과가 있다"],
+      "cadence_pattern": "mechanism_first",
+      "section_affinity": ["mechanistic bridge"]
+    },
+    {
+      "sentence_type": "product_extrapolation_line",
+      "allowed_openers": ["이제 설계의 관점으로 옮겨가면", "제품 설계 수준에서는"],
+      "preferred_verbs": ["증폭시키는 방향으로 생각해볼 수 있다", "더 크게 드러내는 구조일 수 있다"],
+      "banned_phrases": ["sheet형보다 우월하다", "항노화가 된다"],
+      "cadence_pattern": "design_extension",
+      "section_affinity": ["product/design extension"]
+    },
+    {
+      "sentence_type": "open_question_line",
+      "allowed_openers": ["여기서 남는 질문은", "이 지점에서 중요한 것은"],
+      "preferred_verbs": ["질문이다", "검증이 필요한 부분이다"],
+      "banned_phrases": ["이미 해결되었다"],
+      "cadence_pattern": "question_forward",
+      "section_affinity": ["verification agenda", "limitation reveal"]
+    }
+  ]
+}

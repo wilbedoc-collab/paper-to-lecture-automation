@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-04-18T14:15:41.638022+00:00",
+  "claims": [
+    {
+      "claim_id": "C001",
+      "limitation_inserted": false,
+      "counter_inserted": false,
+      "status": "support_only"
+    }
+  ]
+}

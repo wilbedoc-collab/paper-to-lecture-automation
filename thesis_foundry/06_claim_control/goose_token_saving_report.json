@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-04-18T14:53:15.463733+00:00",
+  "items": [
+    {
+      "evidence_id": "evidence_001",
+      "original_chars": 6,
+      "approved_chars": 6,
+      "saved_chars": 0
+    },
+    {
+      "evidence_id": "evidence_002",
+      "original_chars": 6,
+      "approved_chars": 6,
+      "saved_chars": 0
+    },
+    {
+      "evidence_id": "evidence_003",
+      "original_chars": 6,
+      "approved_chars": 6,
+      "saved_chars": 0
+    },
+    {
+      "evidence_id": "evidence_004",
+      "original_chars": 6,
+      "approved_chars": 6,
+      "saved_chars": 0
+    }
+  ],
+  "total_saved_chars": 0
+}

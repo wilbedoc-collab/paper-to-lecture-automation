@@ -1,0 +1,23 @@
+{
+  "support_queries_input_count": 2,
+  "counter_queries_input_count": 0,
+  "comparison_queries_input_count": 1,
+  "proxy_queries_input_count": 1,
+  "total_queries_before_dedup": 4,
+  "total_queries_after_dedup": 3,
+  "submitted_query_samples": [
+    "micronized particulate acellular dermal matrix",
+    "acellular dermal matrix host integration",
+    "particulate matrix skin regeneration dermal"
+  ],
+  "support_records": 11,
+  "counter_records": 0,
+  "comparison_records": 3,
+  "proxy_records": 8,
+  "support_hit_count": 11,
+  "counter_hit_count": 0,
+  "comparison_hit_count": 3,
+  "proxy_hit_count": 8,
+  "retrieved_count": 22,
+  "deduped_records": 18
+}

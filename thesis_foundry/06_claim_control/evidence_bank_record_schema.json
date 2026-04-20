@@ -1,0 +1,19 @@
+{
+  "schema_name": "evidence_bank_record_v1",
+  "required": [
+    "topic_id",
+    "topic_class",
+    "source_id",
+    "source_type",
+    "title",
+    "abstract_or_excerpt",
+    "full_text_status",
+    "triage_result",
+    "verification_status",
+    "evidence_level_cap",
+    "retrieval_trace"
+  ],
+  "triage_values": ["pass", "low_trust", "reject"],
+  "full_text_status_values": ["full_text_ok", "abstract_fallback", "paywall", "parse_timeout", "scanned_pdf_failed"],
+  "verification_values": ["verified", "low_trust", "rejected"]
+}

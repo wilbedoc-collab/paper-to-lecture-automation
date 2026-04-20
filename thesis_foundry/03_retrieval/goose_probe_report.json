@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-04-18T13:25:11.193664+00:00",
+  "retrieval_bridge_v4_current_goose_integration": false,
+  "probe_cases": [
+    {
+      "case_id": "probe_001",
+      "goose_helper_invoked": true,
+      "helper_output": {
+        "key_sentence_candidates": [
+          "This translational study explored ECM-contact restoration across aging tissue contexts",
+          "Results were mixed and require full text inspection for directness clarification"
+        ],
+        "compression_candidate": "This translational study explored ECM-contact restoration across aging tissue contexts Results were mixed and require full text inspection for directness clarification"
+      },
+      "validator_result": {
+        "accepted_sentences": [
+          "This translational study explored ECM-contact restoration across aging tissue contexts",
+          "Results were mixed and require full text inspection for directness clarification"
+        ],
+        "accepted_compression": null,
+        "accepted": true
+      },
+      "safe_to_integrate": true
+    },
+    {
+      "case_id": "probe_002",
+      "goose_helper_invoked": false,
+      "helper_output": null,
+      "validator_result": {
+        "accepted": false,
+        "accepted_sentences": [],
+        "accepted_compression": null
+      },
+      "safe_to_integrate": false
+    }
+  ],
+  "recommendation": "integrate helper-only Goose path into retrieval_bridge_v4 if and only if validator-accepted candidates exist"
+}

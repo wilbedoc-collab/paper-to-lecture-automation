@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "parent_sentence_id": "S003",
+      "axis_id": "S003_A01",
+      "anchor": "[Axis: structural_cue | Source: P0002 | Scope: mechanistic_only]",
+      "parent_key_noun_phrase": "구조적 질서의 흔적",
+      "inherited_lexical_span": "이 \"구조적 질서의 흔적\"",
+      "lexical_inheritance_pass": true
+    },
+    {
+      "parent_sentence_id": "S004",
+      "axis_id": "S004_A01",
+      "anchor": "[Axis: structural_cue | Source: P0003 | Scope: mechanistic_only]",
+      "parent_key_noun_phrase": "공간적 배열과 결합 관계",
+      "inherited_lexical_span": "이 \"공간적 배열과 결합 관계\"",
+      "lexical_inheritance_pass": true
+    }
+  ]
+}

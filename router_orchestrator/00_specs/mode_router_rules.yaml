@@ -1,0 +1,125 @@
+version: "1.1"
+description: "Heuristics, guardrails, and decomposition rules for multi-engine intent routing"
+
+confidence_thresholds:
+  high_confidence: 0.85
+  minimum_routing_threshold: 0.60
+
+fallback_behavior:
+  fallback_mode: broad_review_mode
+  use_clarification_flag_when_ambiguous: true
+  clarification_flag_threshold: 0.60
+  note: "If no mode clears minimum threshold strongly, mark the job as ambiguous before falling back."
+
+decision_priority:
+  - intent_markers
+  - request_structure
+  - trigger_keywords
+  - guardrails
+  - fallback_behavior
+
+modes:
+  thesis_mode:
+    route_to: deep_thesis_builder
+    intent_markers:
+      - strong claim or assertion
+      - position to defend or argue
+      - comparison with superiority or directional advantage
+      - causal conclusion
+      - mechanistic claim requiring support/threat evaluation
+    trigger_keywords:
+      - defend
+      - argue
+      - claim
+      - prove
+      - is not simply X but Y
+      - deserves attention
+      - driver of
+      - more important than
+      - main culprit
+      - should be understood as
+
+  exploration_mode:
+    route_to: exploration_mapper
+    intent_markers:
+      - request for research landscape
+      - identifying emerging trends or clusters
+      - mapping gaps or signal strength
+      - timeline or evolution of a field
+      - state of the field
+      - current direction of research
+    trigger_keywords:
+      - trends
+      - trend
+      - landscape
+      - emerging
+      - themes
+      - mapping
+      - evidence distribution
+      - hot topics
+      - research focus
+      - state of the field
+      - where is the field going
+      - evolving
+
+  broad_review_mode:
+    route_to: broad_review_builder
+    intent_markers:
+      - educational overview without strict conclusion
+      - balanced summary of a broad topic
+      - introduction to a field
+      - broad teaching-oriented synthesis
+    trigger_keywords:
+      - overview
+      - summarize
+      - basic biology of
+      - introduction to
+      - broad outline
+      - lecture outline
+      - teach me
+      - review
+
+mixed_input_decomposition:
+  supported: true
+  rules:
+    - condition: "Input asks for both a landscape map and a defensible claim"
+      action:
+        primary_mode: exploration_mode
+        secondary_mode: thesis_mode
+        execution_plan:
+          - run exploration_mapper
+          - extract candidate theses
+          - rank candidates
+          - prepare candidate_thesis_handoff.json
+    - condition: "Input asks for a broad overview followed by a specific claim defense"
+      action:
+        primary_mode: broad_review_mode
+        secondary_mode: thesis_mode
+        execution_plan:
+          - run broad_review_builder for context
+          - run deep_thesis_builder for specific claim target
+
+disallowed_misroutes:
+  - misroute: "Treating a question about trends as a thesis to defend"
+    guardrail: "If input contains explicit trend/landscape/evolution intent, force confidence of thesis_mode to < 0.30."
+  - misroute: "Treating a highly specific claim as a broad review"
+    guardrail: "If input asserts a specific mechanism, causal thesis, or superiority direction, force confidence of broad_review_mode to < 0.40."
+  - misroute: "Treating an educational overview request as exploration mode"
+    guardrail: "If the user asks for overview, introduction, or lecture outline without trend language, exploration_mode confidence should be reduced."
+
+language_support:
+  detect_korean_and_english: true
+  note: "Router should classify intent independent of language."
+
+source_policies:
+  - pubmed_only
+  - pubmed_plus_web
+  - pubmed_plus_news
+  - pubmed_plus_web_plus_market
+  - web_only
+
+source_tiers:
+  Tier_1: peer-reviewed literature
+  Tier_2: reviews institutional reports society statements
+  Tier_3: patents trial registries conference materials
+  Tier_4: news company pages media blogs market reports

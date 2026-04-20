@@ -1,0 +1,27 @@
+source_policies:
+  pubmed_only:
+    allow:
+      - pubmed
+  pubmed_plus_web:
+    allow:
+      - pubmed
+      - web
+  pubmed_plus_news:
+    allow:
+      - pubmed
+      - news
+  pubmed_plus_web_plus_market:
+    allow:
+      - pubmed
+      - web
+      - market
+  web_only:
+    allow:
+      - web
+tier_rules:
+  Tier_1: peer-reviewed literature
+  Tier_2: reviews institutional reports society statements
+  Tier_3: patents trial registries conference materials
+  Tier_4: news company pages media blogs market reports
+rule:
+  web_sources_never_equal_peer_reviewed: true

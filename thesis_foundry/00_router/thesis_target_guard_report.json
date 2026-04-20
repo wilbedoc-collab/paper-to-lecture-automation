@@ -1,0 +1,11 @@
+{
+  "thesis_alignment_risk": 0,
+  "claim_strength_mismatch_risk": 0,
+  "proxy_drift_risk": 0,
+  "conclusion_scope_overreach": 0,
+  "domain_extension_risk": 0,
+  "wording_band_violation": 0,
+  "mode_misrouting_risk": 0,
+  "primary_question_type": "comparison_thesis",
+  "selected_mode": "hypothetical_domain"
+}

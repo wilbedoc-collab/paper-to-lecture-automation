@@ -1,0 +1,25 @@
+{
+  "main_thesis": "   ",
+  "thesis_type": "mechanism",
+  "queries_core": [
+    {
+      "rank": 2,
+      "query": "   ",
+      "priority_reason": "wrong label"
+    },
+    {
+      "rank": 2,
+      "query": "valid query text",
+      "priority_reason": "direct thesis match"
+    }
+  ],
+  "queries_mechanism": [],
+  "queries_counter": [],
+  "queries_proxy": [],
+  "queries_trend": [],
+  "metadata": {
+    "generator": "macminibot",
+    "style": "",
+    "domain": "regenerative medicine"
+  }
+}

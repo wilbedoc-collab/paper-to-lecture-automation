@@ -1,0 +1,14 @@
+input_text: 현재 ECM과 longevity의 연구 경향이 어떻게 변하고 있는지 알고 싶어.
+detected_mode: exploration_mode
+source_policy: pubmed_only
+target_engine: exploration_mapper
+audience: lecture
+objective: trend mapping first
+desired_output_types: ["trend_mapping_report", "signal_vs_noise_report", "candidate_theses"]
+citation_density_policy: normal
+exploration_depth: standard
+thesis_depth: standard
+candidate_thesis_generation_required: true
+downstream_thesis_handoff_allowed: true
+ambiguity_flag: false
+mode_confidence: 0.92

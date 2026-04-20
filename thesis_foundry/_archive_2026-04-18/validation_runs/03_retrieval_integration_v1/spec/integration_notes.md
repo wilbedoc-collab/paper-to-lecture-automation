@@ -1,0 +1,4 @@
+- entrypoint: thesis_foundry/retrieval_bridge_v4.py
+- backup: thesis_foundry/03_retrieval_integration_v1/spec/retrieval_bridge_v4.pre_integration.py
+- merged policy: weak abstract suppression, indirect borderline default, mismatch guardrail, salvage reject transparency, strict handoff gate
+- Goose role unchanged: helper-only

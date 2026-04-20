@@ -1,0 +1,17 @@
+{
+  "required_keys": [
+    "input_topic",
+    "retrieval_summary",
+    "claim_decomposition",
+    "evidence_grading",
+    "lecture_draft",
+    "short_briefing",
+    "validation_target",
+    "entrypoint",
+    "topic_thesis_line"
+  ],
+  "optional_keys": [
+    "canonical_execution_path"
+  ],
+  "contract_name": "lecture_claim_control_descriptor_v1"
+}

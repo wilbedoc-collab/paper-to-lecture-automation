@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "adjacent_targets_processed_sequentially": true,
+  "active_sentence_order_integrity": true,
+  "results": [
+    {
+      "sentence_id": "S003",
+      "context_cohesion_score": 0.8,
+      "orphaned_claim_warning": false,
+      "linked_claim_ids": [],
+      "loss_reason": null,
+      "claim_reference_count_before_orphan": {
+        "C001": 1
+      }
+    },
+    {
+      "sentence_id": "S004",
+      "context_cohesion_score": 0.8,
+      "orphaned_claim_warning": true,
+      "linked_claim_ids": [
+        "C002"
+      ],
+      "loss_reason": "active_support_reference_count_zero",
+      "claim_reference_count_before_orphan": {
+        "C001": 1,
+        "C002": 0
+      }
+    }
+  ]
+}

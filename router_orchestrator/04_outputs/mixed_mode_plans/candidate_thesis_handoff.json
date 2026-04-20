@@ -1,0 +1,11 @@
+{
+  "project_spec_version": "v2.2",
+  "chosen_candidate_thesis": null,
+  "strongest_evidence_clusters": [],
+  "controversy_list": [],
+  "suggested_lecture_structure_seeds": [],
+  "known_pitfalls": [
+    "No ranked candidate thesis available yet from exploration output."
+  ],
+  "hype_warnings": []
+}

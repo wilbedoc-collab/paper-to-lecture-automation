@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "axis_id": "S002_A01",
+      "support_checked": true,
+      "counter_checked": true,
+      "gap_checked": true,
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ]
+    },
+    {
+      "axis_id": "S003_A01",
+      "support_checked": true,
+      "counter_checked": true,
+      "gap_checked": true,
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ]
+    },
+    {
+      "axis_id": "S004_A01",
+      "support_checked": true,
+      "counter_checked": true,
+      "gap_checked": true,
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ]
+    },
+    {
+      "axis_id": "S004_A02",
+      "support_checked": true,
+      "counter_checked": true,
+      "gap_checked": true,
+      "query_families": [
+        "direct_support",
+        "indirect_support",
+        "limitation",
+        "counter",
+        "gap"
+      ]
+    }
+  ]
+}

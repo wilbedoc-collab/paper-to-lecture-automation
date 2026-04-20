@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-04-18T14:53:15.317571+00:00",
+  "canonical_groups": {
+    "hADM": {
+      "canonical": "hADM",
+      "expansions": [
+        "human acellular dermal matrix",
+        "acellular dermal matrix",
+        "ADM"
+      ],
+      "avoid_patterns": [
+        "alloderm marketing only"
+      ],
+      "source_family_affinity": [
+        "biomedical",
+        "biomaterial"
+      ]
+    },
+    "ECM": {
+      "canonical": "ECM",
+      "expansions": [
+        "extracellular matrix",
+        "matrix adhesion",
+        "matrix interaction"
+      ],
+      "avoid_patterns": [
+        "ecm unrelated pollution"
+      ],
+      "source_family_affinity": [
+        "biomedical"
+      ]
+    },
+    "fibroblast attachment": {
+      "canonical": "fibroblast attachment",
+      "expansions": [
+        "fibroblast adhesion",
+        "cell attachment",
+        "cell-matrix adhesion"
+      ],
+      "avoid_patterns": [
+        "unrelated fibroblast assay"
+      ],
+      "source_family_affinity": [
+        "biomedical"
+      ]
+    },
+    "biomaterial architecture": {
+      "canonical": "biomaterial architecture",
+      "expansions": [
+        "scaffold architecture",
+        "matrix microarchitecture",
+        "porosity structure"
+      ],
+      "avoid_patterns": [
+        "unrelated synthetic polymer only"
+      ],
+      "source_family_affinity": [
+        "biomaterial"
+      ]
+    },
+    "intervention_form_factor": {
+      "canonical": "intervention_form_factor",
+      "expansions": [
+        "sheet",
+        "micronized powder",
+        "particulate matrix"
+      ],
+      "avoid_patterns": [
+        "intact sheet only noise"
+      ],
+      "source_family_affinity": [
+        "biomaterial"
+      ]
+    }
+  }
+}

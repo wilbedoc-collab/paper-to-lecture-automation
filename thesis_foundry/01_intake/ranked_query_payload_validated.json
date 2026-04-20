@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-04-18T14:53:15.317771+00:00",
+  "topic_id": "노화는-세포와-ecm의-접촉면의-감소로-나타나며-접촉면의-증가는-노화의--caa75e6f5b",
+  "query_groups": {
+    "supportive": [
+      {
+        "query": "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다",
+        "intent": "supportive",
+        "lane": "core",
+        "source_family": "biomedical",
+        "form_factor": "unspecified"
+      },
+      {
+        "query": "ECM adhesion senescence mechanism",
+        "intent": "supportive",
+        "lane": "mechanism",
+        "source_family": "biomedical",
+        "form_factor": "unspecified"
+      },
+      {
+        "query": "cell matrix contact aging",
+        "intent": "supportive",
+        "lane": "proxy",
+        "source_family": "biomedical",
+        "form_factor": "unspecified"
+      },
+      {
+        "query": "acellular dermal matrix microarchitecture remodeling",
+        "intent": "supportive",
+        "lane": "mechanism",
+        "source_family": "biomaterial",
+        "form_factor": "unspecified"
+      }
+    ],
+    "neutral_validation": [
+      {
+        "query": "matrix architecture cell infiltration scaffold",
+        "intent": "neutral_validation",
+        "lane": "proxy",
+        "source_family": "biomaterial",
+        "form_factor": "unspecified"
+      }
+    ],
+    "counter": [
+      {
+        "query": "alternative causes of cellular senescence",
+        "intent": "counter",
+        "lane": "mechanism",
+        "source_family": "biomedical",
+        "form_factor": "unspecified"
+      },
+      {
+        "query": "ECM adhesion aging contradiction",
+        "intent": "counter",
+        "lane": "proxy",
+        "source_family": "biomedical",
+        "form_factor": "unspecified"
+      }
+    ]
+  },
+  "validation": {
+    "form_factor_axis_applied": false,
+    "therapeutic_requires_biomedical": true,
+    "deterministic_final_json": true
+  }
+}

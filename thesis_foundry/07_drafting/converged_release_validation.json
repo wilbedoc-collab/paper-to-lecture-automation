@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "release_mode": "speculative_internal_release",
+  "unsupported_leak": 0,
+  "counter_omission": 0,
+  "empirical_masquerade": 0
+}

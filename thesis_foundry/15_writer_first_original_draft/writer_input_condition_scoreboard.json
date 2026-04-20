@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-04-19T17:06:56.729913+00:00",
+  "items": [
+    {
+      "arm_id": "A",
+      "scores": {
+        "thesis_pressure": 7,
+        "opening_punch": 6,
+        "mechanism_depth": 5,
+        "evidence_naturalness": 5,
+        "counter_reversal_force": 5,
+        "conclusion_punchline": 6,
+        "spoken_readability": 8,
+        "persona_fidelity": 7,
+        "anti_genericity": 6,
+        "input_specificity": 6,
+        "extensibility": 7,
+        "postprocess_friendliness": 8
+      },
+      "weighted_score": 83.1
+    },
+    {
+      "arm_id": "B",
+      "scores": {
+        "thesis_pressure": 8,
+        "opening_punch": 7,
+        "mechanism_depth": 8,
+        "evidence_naturalness": 7,
+        "counter_reversal_force": 7,
+        "conclusion_punchline": 7,
+        "spoken_readability": 7,
+        "persona_fidelity": 7,
+        "anti_genericity": 8,
+        "input_specificity": 8,
+        "extensibility": 8,
+        "postprocess_friendliness": 8
+      },
+      "weighted_score": 97.8
+    },
+    {
+      "arm_id": "C",
+      "scores": {
+        "thesis_pressure": 8,
+        "opening_punch": 7,
+        "mechanism_depth": 7,
+        "evidence_naturalness": 7,
+        "counter_reversal_force": 7,
+        "conclusion_punchline": 8,
+        "spoken_readability": 8,
+        "persona_fidelity": 8,
+        "anti_genericity": 8,
+        "input_specificity": 8,
+        "extensibility": 8,
+        "postprocess_friendliness": 9
+      },
+      "weighted_score": 101.2
+    },
+    {
+      "arm_id": "D",
+      "scores": {
+        "thesis_pressure": 6,
+        "opening_punch": 5,
+        "mechanism_depth": 6,
+        "evidence_naturalness": 4,
+        "counter_reversal_force": 6,
+        "conclusion_punchline": 5,
+        "spoken_readability": 5,
+        "persona_fidelity": 6,
+        "anti_genericity": 7,
+        "input_specificity": 7,
+        "extensibility": 6,
+        "postprocess_friendliness": 6
+      },
+      "weighted_score": 75.1
+    },
+    {
+      "arm_id": "E",
+      "scores": {
+        "thesis_pressure": 8,
+        "opening_punch": 8,
+        "mechanism_depth": 8,
+        "evidence_naturalness": 7,
+        "counter_reversal_force": 7,
+        "conclusion_punchline": 8,
+        "spoken_readability": 8,
+        "persona_fidelity": 8,
+        "anti_genericity": 8,
+        "input_specificity": 8,
+        "extensibility": 8,
+        "postprocess_friendliness": 8
+      },
+      "weighted_score": 102.0
+    }
+  ]
+}

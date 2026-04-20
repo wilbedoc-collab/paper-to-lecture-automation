@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "sentence_id": "S001",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S002",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S003",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S004",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S005",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S006",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S007",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S008",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S009",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S010",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S011",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S012",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S013",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S014",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S015",
+      "best_direct_paper": null,
+      "best_bridge_paper": null,
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    },
+    {
+      "sentence_id": "S016",
+      "best_direct_paper": null,
+      "best_bridge_paper": "paper_bridge",
+      "best_counter_paper": "paper_counter",
+      "best_gap_explainer": "paper_gap",
+      "supporting_passage": "핵심 지지 구절",
+      "limitation_passage": "핵심 limitation 구절",
+      "counter_passage": "핵심 counter 구절",
+      "passage_scope_note": "scope_checked"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "axis_id": "S002_A01",
+      "evidence_scope": "conceptual_only",
+      "biological_level": "matrix_interface",
+      "confidence_band": "medium",
+      "allowed_extension_surface": "frame_expansion",
+      "forbidden_extension_surface": "mechanistic phrasing",
+      "axis_verdict": "frame_only"
+    },
+    {
+      "axis_id": "S003_A01",
+      "evidence_scope": "mechanistic_only",
+      "biological_level": "cellular",
+      "confidence_band": "medium",
+      "allowed_extension_surface": "mechanism_expansion",
+      "forbidden_extension_surface": "clinical efficacy",
+      "axis_verdict": "expandable_indirect"
+    },
+    {
+      "axis_id": "S004_A01",
+      "evidence_scope": "mechanistic_only",
+      "biological_level": "cellular",
+      "confidence_band": "medium",
+      "allowed_extension_surface": "mechanism_expansion",
+      "forbidden_extension_surface": "clinical efficacy",
+      "axis_verdict": "expandable_indirect"
+    },
+    {
+      "axis_id": "S004_A02",
+      "evidence_scope": "mechanistic_only",
+      "biological_level": "cellular",
+      "confidence_band": "medium",
+      "allowed_extension_surface": "mechanism_expansion",
+      "forbidden_extension_surface": "clinical efficacy",
+      "axis_verdict": "expandable_indirect"
+    }
+  ]
+}

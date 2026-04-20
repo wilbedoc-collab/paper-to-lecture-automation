@@ -1,0 +1,18 @@
+{
+  "phase": "v2.2",
+  "implementation_order": [
+    "audit current engines and reusable front-end utilities",
+    "define router and source-policy specs",
+    "define output contracts by mode",
+    "implement mode_router",
+    "implement source_policy_router",
+    "implement job_spec_builder",
+    "implement candidate_thesis_adapter",
+    "connect exploration mode",
+    "connect thesis mode",
+    "connect broad review mode",
+    "test mixed-mode handling",
+    "generate routing examples and run logs"
+  ],
+  "status": "in_progress"
+}

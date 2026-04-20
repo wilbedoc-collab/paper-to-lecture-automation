@@ -1,0 +1,2 @@
+- thesis_line: 노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다
+- limitation_line: 현재 이 claim은 근거 부족으로 본문에서 제외함 [C001:L1|drop]

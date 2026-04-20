@@ -1,0 +1,33 @@
+{
+  "main_thesis": "Micronized matrix may be more advantageous than sheet-type matrix in regenerative or anti-aging contexts under at least some biologically relevant conditions",
+  "thesis_type": "comparison_thesis",
+  "queries_core": [
+    {
+      "rank": 1,
+      "query": "micronized particulate acellular dermal matrix",
+      "priority_reason": "direct thesis match"
+    }
+  ],
+  "queries_mechanism": [
+    {
+      "rank": 1,
+      "query": "acellular dermal matrix host integration",
+      "priority_reason": "high mechanistic yield"
+    }
+  ],
+  "queries_counter": [],
+  "queries_proxy": [
+    {
+      "rank": 1,
+      "query": "particulate matrix skin regeneration dermal",
+      "priority_reason": "proxy evidence value"
+    }
+  ],
+  "queries_trend": [],
+  "queries_creative_bridge": [],
+  "metadata": {
+    "generator": "nanobot+python",
+    "style": "mvp-laned",
+    "domain": "ECM / micronized matrix / particulate matrix / sheet matrix / regeneration / anti-aging"
+  }
+}

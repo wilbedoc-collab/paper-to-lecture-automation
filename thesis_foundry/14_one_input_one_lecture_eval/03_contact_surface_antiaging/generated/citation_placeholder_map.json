@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-04-19T15:23:30.604767+00:00",
+  "items": [
+    {
+      "sentence_id": "S003",
+      "placeholder": "[CITATION_NEEDED:ecm-structural-order]",
+      "reason": "support_required_not_yet_bound"
+    },
+    {
+      "sentence_id": "S006",
+      "placeholder": "[CITATION_NEEDED:ecm-order-vs-extract]",
+      "reason": "support_required_not_yet_bound"
+    },
+    {
+      "sentence_id": "S010",
+      "placeholder": "[CITATION_NEEDED:life-entropy-lineage]",
+      "reason": "support_required_not_yet_bound"
+    },
+    {
+      "sentence_id": "S012",
+      "placeholder": "[CITATION_NEEDED:cell-ecm-signaling]",
+      "reason": "support_required_not_yet_bound"
+    },
+    {
+      "sentence_id": "S018",
+      "placeholder": "[CITATION_NEEDED:comparative-structure-preservation]",
+      "reason": "support_required_not_yet_bound"
+    },
+    {
+      "sentence_id": "S021",
+      "placeholder": "[CITATION_NEEDED:counter-clinical-proof-gap]",
+      "reason": "support_required_not_yet_bound"
+    }
+  ]
+}

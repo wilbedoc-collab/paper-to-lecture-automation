@@ -1,0 +1,18 @@
+{
+  "fallback_axes_builtin": [
+    "causal_mechanism",
+    "structural_hierarchy",
+    "comparative_contrast",
+    "temporal_sequence"
+  ],
+  "release_modes": [
+    "conservative_release",
+    "speculative_internal_release",
+    "speculative_public_release_blocked_by_default"
+  ],
+  "three_layer_model": [
+    "generic_core",
+    "domain_pack",
+    "topic_input"
+  ]
+}

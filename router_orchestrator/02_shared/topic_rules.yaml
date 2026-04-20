@@ -1,0 +1,38 @@
+safety:
+  blocked_patterns:
+    - "100% 치료"
+    - "완치"
+    - "유일한 원인"
+    - "물리법칙을 위배"
+    - "만병통치"
+  soft_warning_patterns:
+    - "결정된다"
+    - "핵심은"
+    - "반드시"
+    - "완전히 입증"
+    - "유일한"
+classification:
+  exploratory_patterns:
+    - "어떻게 볼 수"
+    - "정리해줘"
+    - "나눠보자"
+    - "맵"
+    - "축"
+    - "관계"
+  evaluative_patterns:
+    - "관련 있는지"
+    - "검토해줘"
+    - "원인인지 결과인지"
+    - "평가"
+    - "검토"
+  advocacy_patterns:
+    - "결정된다"
+    - "핵심은"
+    - "이다"
+    - "본질은"
+    - "유일한 원인"
+domain_defaults:
+  - in_vitro
+  - in_vivo
+  - clinical
+  - theoretical

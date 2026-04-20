@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-04-18T16:52:59.397318+00:00",
+  "items": [
+    {
+      "claim_id": "C001",
+      "candidate_sentence_types_considered": [
+        "direct_claim_line",
+        "conservative_claim_line",
+        "mechanistic_implication_line",
+        "exploratory_hypothesis_line",
+        "open_question_line",
+        "drop"
+      ],
+      "rejected_sentence_types": [],
+      "rejection_reasons": [],
+      "selected_sentence_type": "exploratory_hypothesis_line",
+      "selected_template_id": "exploratory_hypothesis_line_template_001",
+      "applied_limitations": [
+        "직접적으로 부착 가능한 근거가 부족하다."
+      ],
+      "applied_counters": [
+        "현재 반대 또는 긴장되는 근거를 함께 고려해야 한다."
+      ],
+      "final_anchor_string": "[C001:L1|exploratory_hypothesis]",
+      "final_gap_anchor_string": "[Gap: no_claim_attachable_fulltext]",
+      "prohibited_overreach_pass": true,
+      "renderer_consumed": false,
+      "release_gate_result": "PENDING"
+    },
+    {
+      "claim_id": "C002",
+      "candidate_sentence_types_considered": [
+        "direct_claim_line",
+        "conservative_claim_line",
+        "mechanistic_implication_line",
+        "exploratory_hypothesis_line",
+        "open_question_line",
+        "drop"
+      ],
+      "rejected_sentence_types": [],
+      "rejection_reasons": [],
+      "selected_sentence_type": "exploratory_hypothesis_line",
+      "selected_template_id": "exploratory_hypothesis_line_template_001",
+      "applied_limitations": [
+        "직접적으로 부착 가능한 근거가 부족하다."
+      ],
+      "applied_counters": [
+        "현재 반대 또는 긴장되는 근거를 함께 고려해야 한다."
+      ],
+      "final_anchor_string": "[C002:L1|exploratory_hypothesis]",
+      "final_gap_anchor_string": "[Gap: no_claim_attachable_fulltext]",
+      "prohibited_overreach_pass": true,
+      "renderer_consumed": false,
+      "release_gate_result": "PENDING"
+    },
+    {
+      "claim_id": "C003",
+      "candidate_sentence_types_considered": [
+        "direct_claim_line",
+        "conservative_claim_line",
+        "mechanistic_implication_line",
+        "exploratory_hypothesis_line",
+        "open_question_line",
+        "drop"
+      ],
+      "rejected_sentence_types": [],
+      "rejection_reasons": [],
+      "selected_sentence_type": "exploratory_hypothesis_line",
+      "selected_template_id": "exploratory_hypothesis_line_template_001",
+      "applied_limitations": [
+        "직접적으로 부착 가능한 근거가 부족하다."
+      ],
+      "applied_counters": [
+        "현재 반대 또는 긴장되는 근거를 함께 고려해야 한다."
+      ],
+      "final_anchor_string": "[C003:L1|exploratory_hypothesis]",
+      "final_gap_anchor_string": "[Gap: no_claim_attachable_fulltext]",
+      "prohibited_overreach_pass": true,
+      "renderer_consumed": false,
+      "release_gate_result": "PENDING"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "allowed_expression_band": [
+    "remains hypothesis-level",
+    "may plausibly differ",
+    "requires direct comparison"
+  ],
+  "caution_expression_band": [
+    "bridge evidence supports discussion, not establishment"
+  ],
+  "blocked_expression_band": [
+    "more advantageous than",
+    "evidence favors A over B",
+    "superior to",
+    "better than"
+  ]
+}

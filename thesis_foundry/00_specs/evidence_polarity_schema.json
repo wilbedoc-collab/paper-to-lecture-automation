@@ -1,0 +1,19 @@
+{
+  "classes": ["Support", "Limiting", "Counter", "Irrelevant"],
+  "secondary_tags": [
+    "direct_support",
+    "mechanistic_support",
+    "translational_support",
+    "review_only",
+    "context_specific",
+    "adverse_signal",
+    "uncertain_direction"
+  ],
+  "required_fields": [
+    "pmid",
+    "title",
+    "polarity",
+    "secondary_tags",
+    "rationale"
+  ]
+}

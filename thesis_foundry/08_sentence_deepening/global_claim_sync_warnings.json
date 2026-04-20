@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "sentence_id": "S004",
+      "warning_flags": [
+        "weakened_by_sentence_patch",
+        "orphan_support_risk"
+      ],
+      "linked_claim_ids": [
+        "C002"
+      ],
+      "loss_reason": "active_support_reference_count_zero",
+      "claim_reference_count_before_orphan": {
+        "C001": 1,
+        "C002": 0
+      },
+      "downstream_claim_sync_flag": true
+    }
+  ]
+}

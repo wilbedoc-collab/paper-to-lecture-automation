@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-04-18T16:52:59.464505+00:00",
+  "prompt_binding_present": true,
+  "items": [
+    {
+      "span_id": "L01",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L02",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L03",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L04",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L05",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L06",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L07",
+      "edit_kind": "human_like_finish"
+    },
+    {
+      "span_id": "L08",
+      "edit_kind": "human_like_finish"
+    }
+  ]
+}

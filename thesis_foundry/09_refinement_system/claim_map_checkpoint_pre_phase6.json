@@ -1,0 +1,35 @@
+{
+  "topic": "세포의 노화는 ECM과의 접촉면이 줄어드는 것과 밀접한 연관이 있고 세포가 ECM의 접합 면적을 넓히는 것은 항노화 치료의 한 방향이 될 수 있다",
+  "topic_thesis_line": "ECM 접촉면 감소와 세포 노화의 연관성을 검토하고, ECM 접촉면 확대 전략이 항노화 개입 가설로 어느 수준까지 방어 가능한지 평가한다.",
+  "manual_intervention_required": false,
+  "claims": [
+    {
+      "claim_id": "C001",
+      "layer": "mechanism",
+      "claim_text": "세포-ECM 접촉 감소는 세포 기능 저하 및 노화 관련 변화와 연결될 수 있다.",
+      "claim_strength_ceiling": "L4",
+      "human_override": false
+    },
+    {
+      "claim_id": "C002",
+      "layer": "pathogenesis",
+      "claim_text": "ECM과의 접촉면 및 부착 신호 감소는 노화 관련 미세환경 변화의 한 축으로 해석될 수 있다.",
+      "claim_strength_ceiling": "L4",
+      "human_override": false
+    },
+    {
+      "claim_id": "C003",
+      "layer": "therapeutic_proposal",
+      "claim_text": "세포의 ECM 접촉면을 넓히는 전략은 항노화 치료의 가설적 방향으로 제안될 수 있다.",
+      "claim_strength_ceiling": "L5",
+      "human_override": false
+    }
+  ],
+  "canonical_execution_path": [
+    "/Users/ahnbot/.openclaw/workspace/thesis_foundry/01_intake/topic_spec.yaml",
+    "/Users/ahnbot/.openclaw/workspace/thesis_foundry/03_retrieval/claim_retrieval_summary.json",
+    "/Users/ahnbot/.openclaw/workspace/thesis_foundry/06_claim_control/claim_map.json",
+    "/Users/ahnbot/.openclaw/workspace/thesis_foundry/06_claim_control/evidence_grading.json",
+    "/Users/ahnbot/.openclaw/workspace/thesis_foundry/07_drafting/claim_controlled_lecture_v1.md"
+  ]
+}

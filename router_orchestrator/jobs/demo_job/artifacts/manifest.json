@@ -1,0 +1,190 @@
+[
+  {
+    "artifact_id": "exploration_summary",
+    "artifact_type": "exploration_summary",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/outputs/exploration_summary.md",
+    "producer_engine": "exploration_mapper",
+    "producer_subjob_id": "subjob_01",
+    "created_at": "now",
+    "handoff_role": "exploration_output",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": false,
+    "metadata": {}
+  },
+  {
+    "artifact_id": "exploration_summary",
+    "artifact_type": "exploration_summary",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_01/outputs/exploration_summary.md",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "subjob_01",
+    "created_at": "now",
+    "handoff_role": "exploration_output",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "topic_context_input"
+    }
+  },
+  {
+    "artifact_id": "candidate_seed_claims",
+    "artifact_type": "candidate_seed_claims",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_01/outputs/candidate_seed_claims.json",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "subjob_01",
+    "created_at": "now",
+    "handoff_role": "candidate_pool",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "candidate_claims_input",
+      "json_pointer": "/claims"
+    }
+  },
+  {
+    "artifact_id": "exploration_summary",
+    "artifact_type": "exploration_summary",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_02/outputs/exploration_summary.md",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "subjob_01",
+    "created_at": "now",
+    "handoff_role": "exploration_output",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "topic_context_input"
+    }
+  },
+  {
+    "artifact_id": "candidate_seed_claims",
+    "artifact_type": "candidate_seed_claims",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_02/outputs/candidate_seed_claims.json",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "subjob_01",
+    "created_at": "now",
+    "handoff_role": "candidate_pool",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "candidate_claim_input",
+      "json_pointer": "/claims",
+      "selection_policy": "top_1",
+      "value_type": "str"
+    }
+  },
+  {
+    "artifact_id": "exploration_summary",
+    "artifact_type": "exploration_summary",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_01/outputs/exploration_summary.md",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "exploration_01",
+    "created_at": "now",
+    "handoff_role": "exploration_output",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "topic_context_input"
+    }
+  },
+  {
+    "artifact_id": "candidate_seed_claims",
+    "artifact_type": "candidate_seed_claims",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_01/outputs/candidate_seed_claims.json",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "exploration_01",
+    "created_at": "now",
+    "handoff_role": "candidate_pool",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "candidate_claim_input",
+      "json_pointer": "/claims",
+      "selection_policy": "top_1",
+      "value_type": "str"
+    }
+  },
+  {
+    "artifact_id": "thesis_brief",
+    "artifact_type": "thesis_brief",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/thesis_01/runs/run_01/outputs/thesis_brief.md",
+    "producer_engine": "thesis_foundry_wrapper",
+    "producer_subjob_id": "thesis_01",
+    "created_at": "now",
+    "handoff_role": "thesis_brief",
+    "consumable_by": [],
+    "required_for_downstream": false,
+    "metadata": {}
+  },
+  {
+    "artifact_id": "final_thesis_packet",
+    "artifact_type": "final_packet",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/thesis_01/runs/run_01/outputs/final_thesis_packet.md",
+    "producer_engine": "thesis_foundry_wrapper",
+    "producer_subjob_id": "thesis_01",
+    "created_at": "now",
+    "handoff_role": "final_output",
+    "consumable_by": [],
+    "required_for_downstream": false,
+    "metadata": {}
+  },
+  {
+    "artifact_id": "review_summary",
+    "artifact_type": "review_summary",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/subjob_01/runs/run_03/outputs/review_summary.md",
+    "producer_engine": "broad_review_builder_wrapper",
+    "producer_subjob_id": "subjob_01",
+    "created_at": "now",
+    "handoff_role": "review_output",
+    "consumable_by": [],
+    "required_for_downstream": false,
+    "metadata": {}
+  },
+  {
+    "artifact_id": "exploration_summary",
+    "artifact_type": "exploration_summary",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_04/outputs/exploration_summary.md",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "exploration_01",
+    "created_at": "now",
+    "handoff_role": "exploration_output",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "topic_context_input"
+    }
+  },
+  {
+    "artifact_id": "candidate_seed_claims",
+    "artifact_type": "candidate_seed_claims",
+    "path": "/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_04/outputs/candidate_seed_claims.json",
+    "producer_engine": "exploration_mapper_wrapper",
+    "producer_subjob_id": "exploration_01",
+    "created_at": "now",
+    "handoff_role": "candidate_pool",
+    "consumable_by": [
+      "candidate_thesis_adapter"
+    ],
+    "required_for_downstream": true,
+    "metadata": {
+      "downstream_injection_key": "candidate_claim_input",
+      "json_pointer": "/claims",
+      "selection_policy": "top_1",
+      "value_type": "str"
+    }
+  }
+]

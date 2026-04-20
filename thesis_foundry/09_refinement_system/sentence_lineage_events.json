@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "sentence_id": "S003",
+      "event_type": "replaced_from_paragraph_patch",
+      "paragraph_id": "P001"
+    },
+    {
+      "sentence_id": "S004",
+      "event_type": "replaced_from_paragraph_patch",
+      "paragraph_id": "P001"
+    }
+  ]
+}

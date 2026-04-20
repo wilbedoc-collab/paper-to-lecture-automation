@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-04-19T17:06:56.730262+00:00",
+  "best_arm": {
+    "arm_id": "E",
+    "scores": {
+      "thesis_pressure": 8,
+      "opening_punch": 8,
+      "mechanism_depth": 8,
+      "evidence_naturalness": 7,
+      "counter_reversal_force": 7,
+      "conclusion_punchline": 8,
+      "spoken_readability": 8,
+      "persona_fidelity": 8,
+      "anti_genericity": 8,
+      "input_specificity": 8,
+      "extensibility": 8,
+      "postprocess_friendliness": 8
+    },
+    "weighted_score": 102.0
+  },
+  "selection_rule_applied": "thesis pressure, input specificity, spoken readability, post-processing friendliness weighted higher",
+  "decision": "promote best arm to writer-first default input condition"
+}

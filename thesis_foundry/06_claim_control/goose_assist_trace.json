@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-04-18T14:53:15.463623+00:00",
+  "items": [
+    {
+      "evidence_id": "evidence_001",
+      "invoked": false,
+      "reason": "threshold_bypass_short_chunks"
+    },
+    {
+      "evidence_id": "evidence_002",
+      "invoked": false,
+      "reason": "threshold_bypass_short_chunks"
+    },
+    {
+      "evidence_id": "evidence_003",
+      "invoked": false,
+      "reason": "threshold_bypass_short_chunks"
+    },
+    {
+      "evidence_id": "evidence_004",
+      "invoked": false,
+      "reason": "threshold_bypass_short_chunks"
+    }
+  ]
+}

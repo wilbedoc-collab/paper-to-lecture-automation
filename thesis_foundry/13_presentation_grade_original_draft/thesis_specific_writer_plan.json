@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-04-19T15:53:31.219365+00:00",
+  "thesis_text": "노화는 세포와 ecm의 접촉면의 감소로 나타나며 접촉면의 증가는 노화의 회복으로 나타난다",
+  "thesis_type": "interface_mechanism_claim",
+  "speaker_domain": "피부과 임상 + 재생의학 해석",
+  "retrieval_gaps": [
+    "direct human evidence missing",
+    "counter balance still thin"
+  ],
+  "evidence_count": 4,
+  "planner_verdict": "PASS",
+  "planner_note": "thesis-specific planner selected a section intent family before writing"
+}

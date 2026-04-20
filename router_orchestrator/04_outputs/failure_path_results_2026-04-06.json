@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "missing_candidate_artifact",
+    "note": "required artifact missing",
+    "returncode": 0,
+    "stdout": "{\n  \"result\": {\n    \"ok\": true,\n    \"engine_name\": \"exploration_mapper_wrapper\",\n    \"job_id\": \"demo_job\",\n    \"subjob_id\": \"exploration_01\",\n    \"status\": \"succeeded\",\n    \"summary\": \"Exploration summary generated successfully.\",\n    \"produced_artifacts\": [\n      \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/outputs/exploration_summary.md\",\n      \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/outputs/candidate_seed_claims.json\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"exploration_summary\",\n        \"artifact_type\": \"exploration_summary\",\n        \"path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/outputs/exploration_summary.md\",\n        \"producer_engine\": \"exploration_mapper_wrapper\",\n        \"producer_subjob_id\": \"exploration_01\",\n        \"created_at\": \"now\",\n        \"handoff_role\": \"exploration_output\",\n        \"consumable_by\": [\n          \"candidate_thesis_adapter\"\n        ],\n        \"required_for_downstream\": true,\n        \"metadata\": {\n          \"downstream_injection_key\": \"topic_context_input\"\n        }\n      },\n      {\n        \"artifact_id\": \"candidate_seed_claims\",\n        \"artifact_type\": \"candidate_seed_claims\",\n        \"path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/outputs/candidate_seed_claims.json\",\n        \"producer_engine\": \"exploration_mapper_wrapper\",\n        \"producer_subjob_id\": \"exploration_01\",\n        \"created_at\": \"now\",\n        \"handoff_role\": \"candidate_pool\",\n        \"consumable_by\": [\n          \"candidate_thesis_adapter\"\n        ],\n        \"required_for_downstream\": true,\n        \"metadata\": {\n          \"downstream_injection_key\": \"candidate_claim_input\",\n          \"json_pointer\": \"/claims\",\n          \"selection_policy\": \"top_1\",\n          \"value_type\": \"str\"\n        }\n      }\n    ],\n    \"artifact_manifest_path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/artifacts/manifest.json\",\n    \"handoff_candidates\": [],\n    \"metrics\": {},\n    \"stdout_log_path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/logs/stdout.log\",\n    \"stderr_log_path\": null,\n    \"logs\": {\n      \"stdout_log\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/logs/stdout.log\",\n      \"stderr_log\": null,\n      \"engine_trace_log\": null\n    },\n    \"error_code\": null,\n    \"error_message\": null,\n    \"error\": {\n      \"code\": null,\n      \"message\": null\n    }\n  },\n  \"validation\": {\n    \"ok\": false,\n    \"errors\": [\n      \"missing produced_artifact: /Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/outputs/candidate_seed_claims.json\",\n      \"produced_artifact not declared in manifest: /Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_02/outputs/candidate_seed_claims.json\"\n    ],\n    \"failure_code\": \"CONTRACT_MISMATCH\"\n  }\n}\n",
+    "stderr": "",
+    "workflow_status": "blocked_missing_dependency",
+    "termination": {
+      "final_status": "blocked_missing_dependency",
+      "reason": "EXPLORATION_VALIDATION_FAILED"
+    },
+    "subjob_states": {
+      "exploration_01": "failed_retryable",
+      "thesis_01": "blocked"
+    }
+  },
+  {
+    "scenario": "incomplete_required",
+    "note": "required artifact incomplete=true",
+    "returncode": 0,
+    "stdout": "{\n  \"result\": {\n    \"ok\": true,\n    \"engine_name\": \"exploration_mapper_wrapper\",\n    \"job_id\": \"demo_job\",\n    \"subjob_id\": \"exploration_01\",\n    \"status\": \"succeeded\",\n    \"summary\": \"Exploration summary generated successfully.\",\n    \"produced_artifacts\": [\n      \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/outputs/exploration_summary.md\",\n      \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/outputs/candidate_seed_claims.json\"\n    ],\n    \"artifacts\": [\n      {\n        \"artifact_id\": \"exploration_summary\",\n        \"artifact_type\": \"exploration_summary\",\n        \"path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/outputs/exploration_summary.md\",\n        \"producer_engine\": \"exploration_mapper_wrapper\",\n        \"producer_subjob_id\": \"exploration_01\",\n        \"created_at\": \"now\",\n        \"handoff_role\": \"exploration_output\",\n        \"consumable_by\": [\n          \"candidate_thesis_adapter\"\n        ],\n        \"required_for_downstream\": true,\n        \"metadata\": {\n          \"downstream_injection_key\": \"topic_context_input\"\n        }\n      },\n      {\n        \"artifact_id\": \"candidate_seed_claims\",\n        \"artifact_type\": \"candidate_seed_claims\",\n        \"path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/outputs/candidate_seed_claims.json\",\n        \"producer_engine\": \"exploration_mapper_wrapper\",\n        \"producer_subjob_id\": \"exploration_01\",\n        \"created_at\": \"now\",\n        \"handoff_role\": \"candidate_pool\",\n        \"consumable_by\": [\n          \"candidate_thesis_adapter\"\n        ],\n        \"required_for_downstream\": true,\n        \"metadata\": {\n          \"downstream_injection_key\": \"candidate_claim_input\",\n          \"json_pointer\": \"/claims\",\n          \"selection_policy\": \"top_1\",\n          \"value_type\": \"str\"\n        }\n      }\n    ],\n    \"artifact_manifest_path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/artifacts/manifest.json\",\n    \"handoff_candidates\": [],\n    \"metrics\": {},\n    \"stdout_log_path\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/logs/stdout.log\",\n    \"stderr_log_path\": null,\n    \"logs\": {\n      \"stdout_log\": \"/Users/ahnbot/.openclaw/workspace/router_orchestrator/jobs/demo_job/subjobs/exploration_01/runs/run_03/logs/stdout.log\",\n      \"stderr_log\": null,\n      \"engine_trace_log\": null\n    },\n    \"error_code\": null,\n    \"error_message\": null,\n    \"error\": {\n      \"code\": null,\n      \"message\": null\n    }\n  },\n  \"validation\": {\n    \"ok\": false,\n    \"errors\": [\n      \"required artifact incomplete: candidate_seed_claims\"\n    ],\n    \"failure_code\": \"CONTRACT_MISMATCH\"\n  }\n}\n",
+    "stderr": "",
+    "workflow_status": "blocked_missing_dependency",
+    "termination": {
+      "final_status": "blocked_missing_dependency",
+      "reason": "EXPLORATION_VALIDATION_FAILED"
+    },
+    "subjob_states": {
+      "exploration_01": "failed_retryable",
+      "thesis_01": "blocked"
+    }
+  },
+  {
+    "scenario": "payload_empty",
+    "note": "claims=[] payload empty",
+    "returncode": 0,
+    "stdout": "{\n  \"status\": \"blocked\",\n  \"reason\": \"PAYLOAD_EMPTY: top_1 selection got empty list\",\n  \"source\": \"handoff_resolver\"\n}\n",
+    "stderr": "",
+    "workflow_status": "blocked_missing_dependency",
+    "termination": {
+      "final_status": "blocked_missing_dependency",
+      "reason": "PAYLOAD_EMPTY: top_1 selection got empty list"
+    },
+    "subjob_states": {
+      "exploration_01": "succeeded",
+      "thesis_01": "blocked"
+    }
+  }
+]

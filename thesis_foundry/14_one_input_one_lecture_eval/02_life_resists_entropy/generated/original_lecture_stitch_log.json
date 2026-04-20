@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-04-19T15:23:30.344599+00:00",
+  "chunked_generation_used": true,
+  "expected_chunk_ids": [
+    "opening",
+    "concept_framing",
+    "thesis_declaration",
+    "mechanism_theory",
+    "evidence_comparison",
+    "counter_reversal",
+    "conclusion"
+  ],
+  "observed_chunk_ids": [
+    "opening",
+    "concept_framing",
+    "thesis_declaration",
+    "mechanism_theory",
+    "evidence_comparison",
+    "counter_reversal",
+    "conclusion"
+  ],
+  "missing_chunks": [],
+  "final_write_allowed": true,
+  "coherence_pass_executed": true,
+  "coherence_actions": []
+}
